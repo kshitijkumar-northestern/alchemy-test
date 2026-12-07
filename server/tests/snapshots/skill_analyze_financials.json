@@ -1,0 +1,32 @@
+{
+  "note": "Educational analysis only. Not investment advice.",
+  "ratios": {
+    "debt_to_equity": {
+      "meets": false,
+      "rule": "< 1.0",
+      "value": 3.87
+    },
+    "gross_margin_pct": {
+      "meets": true,
+      "rule": "> 40%",
+      "value": 46.5
+    },
+    "interest_expense_pct_of_op_income": {
+      "meets": true,
+      "rule": "< 15%",
+      "value": 2.4
+    },
+    "net_margin_pct": {
+      "meets": true,
+      "rule": "> 20%",
+      "value": 27.5
+    },
+    "sga_pct_of_gross_profit": {
+      "meets": true,
+      "rule": "< 30%",
+      "value": 13.98
+    }
+  },
+  "soros_criteria_met": "4/5",
+  "symbol": "AAPL"
+}

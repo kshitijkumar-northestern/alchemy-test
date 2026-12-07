@@ -1,0 +1,12 @@
+metric,value
+total_questions,20
+seed,42
+rag_semantic_sim,0.4527
+base_semantic_sim,0.4086
+delta_semantic_sim,0.0441
+rag_rouge1_recall,0.1081
+base_rouge1_recall,0.0982
+delta_rouge1_recall,0.0099
+rag_concept_cov,0.0044
+base_concept_cov,0.013
+delta_concept_cov,-0.0086

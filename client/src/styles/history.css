@@ -1,0 +1,47 @@
+/* History page: search, grouped conversations, empty state. */
+
+/* History */
+.search-field { position: relative; margin-bottom: var(--space-6); }
+.search-field__icon { position: absolute; top: 50%; left: 0.75rem; transform: translateY(-50%); color: var(--text-subtle); pointer-events: none; }
+.search-field__input { padding-left: 2.25rem; height: 2.5rem; }
+
+.history-group + .history-group { margin-top: var(--space-6); }
+.history-group .eyebrow { display: flex; align-items: center; gap: var(--space-2); margin-bottom: var(--space-2); }
+.history-group__count { color: var(--text-subtle); opacity: 0.8; }
+.history-list { border-top: 1px solid var(--border); }
+.history-item { display: flex; align-items: center; gap: var(--space-2); border-bottom: 1px solid var(--border); }
+.history-item__link {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 0.75rem var(--space-2);
+  margin-left: calc(-1 * var(--space-2));
+  border-radius: var(--radius-md);
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+.history-item__link:hover { background: var(--surface-2); }
+.history-item__title { font-size: var(--text-base); font-weight: 500; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.history-item__meta { font-size: var(--text-xs); color: var(--text-subtle); }
+.history-item__delete { opacity: 0; }
+.history-item:hover .history-item__delete,
+.history-item:focus-within .history-item__delete { opacity: 1; }
+.history-item__delete:hover { color: var(--negative); }
+@media (hover: none) { .history-item__delete { opacity: 1; } }
+.history-list .skeleton--row { border-bottom: 0; margin-top: var(--space-2); }
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-12) var(--space-6);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-subtle);
+  text-align: center;
+}
+.empty-state__title { font-size: var(--text-base); font-weight: 600; }
+.empty-state__text { max-width: 40ch; font-size: var(--text-sm); color: var(--text-muted); }
+.empty-state .btn { margin-top: var(--space-3); }

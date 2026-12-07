@@ -1,0 +1,50 @@
+/* Command palette (Cmd/Ctrl K). */
+
+/* ---------------------------------------------------------------- Command palette */
+
+.cmdk-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 14vh var(--space-4) 0;
+  background: var(--overlay);
+  animation: fade-in var(--dur-fast) var(--ease-out);
+}
+.cmdk {
+  display: flex;
+  flex-direction: column;
+  width: min(35rem, 100%);
+  max-height: min(30rem, 72vh);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  animation: scale-in var(--dur) var(--ease-out);
+}
+.cmdk__header { display: flex; align-items: center; gap: var(--space-3); height: 3.25rem; padding: 0 var(--space-4); border-bottom: 1px solid var(--border); }
+.cmdk__search-icon { flex: none; color: var(--text-subtle); }
+.cmdk__input { flex: 1; min-width: 0; border: 0; background: transparent; font-size: var(--text-md); color: var(--text); }
+.cmdk__input::placeholder { color: var(--text-subtle); }
+.cmdk__input:focus-visible { outline: none; }
+.cmdk__list { flex: 1; overflow-y: auto; padding: var(--space-2); }
+.cmdk__empty { padding: var(--space-8) var(--space-4); text-align: center; font-size: var(--text-sm); color: var(--text-muted); }
+.cmdk__group + .cmdk__group { margin-top: var(--space-2); }
+.cmdk__group-label { padding: var(--space-2) 0.625rem var(--space-1); }
+.cmdk__item {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  height: 2.5rem;
+  padding: 0 0.625rem;
+  border-radius: var(--radius-md);
+  font-size: var(--text-base);
+  color: var(--text);
+  cursor: pointer;
+}
+.cmdk__item--active { background: var(--surface-2); }
+.cmdk__item-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cmdk__item-hint { margin-left: auto; flex: none; font-size: var(--text-xs); color: var(--text-subtle); }

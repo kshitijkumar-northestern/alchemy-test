@@ -1,0 +1,10 @@
+{
+  "cointegrated": true,
+  "cointegration_note": "Statistically cointegrated \u2014 pair trading supported (p < 0.05)",
+  "cointegration_p_value": 0.0,
+  "hedge_ratio": 2.014,
+  "latest_z_score": 0.312,
+  "pair": "SPY / IWM",
+  "period": "1y",
+  "signal": "Neutral \u2014 spread near equilibrium"
+}

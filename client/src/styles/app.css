@@ -1,0 +1,19 @@
+/* =========================================================================
+   Alchemy components. Every value comes from styles/theme.css tokens, so
+   light and dark themes share one set of rules.
+   ========================================================================= */
+
+/* Partials load in this exact order: later rules win over earlier ones, and
+   responsive.css must stay last so its media queries override everything above. */
+@import './shared.css';
+@import './layout.css';
+@import './chat.css';
+@import './composer.css';
+@import './thread.css';
+@import './page.css';
+@import './analytics.css';
+@import './history.css';
+@import './about.css';
+@import './command-palette.css';
+@import './footer.css';
+@import './responsive.css';

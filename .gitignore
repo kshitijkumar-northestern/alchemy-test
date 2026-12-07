@@ -1,0 +1,52 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Claude Code
+.claude/
+
+# Data (user uploads and chat history)
+server/data/uploads/
+server/data/history/
+
+# Design docs (local reference for AI design tools; theme tokens ship in client/src/styles/theme.css)
+DESIGN.md
+PRODUCT.md
+
+# Local planning notes
+PLAN.md
+
+# Tool caches
+.fallow/
+
+# Run state from scripts/start.sh (PID files, logs)
+.run/

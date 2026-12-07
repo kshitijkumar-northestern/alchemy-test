@@ -1,0 +1,107 @@
+/* Overrides that must load last: dark-mode selection steps, touch targets, breakpoints. */
+
+/* Dark mode: raised surfaces read as lighter, selections need a stronger step */
+:root[data-theme='dark'] .cmdk__item--active,
+:root[data-theme='dark'] .view-switch button[aria-pressed='true'] { background: var(--surface-3); }
+:root[data-theme='dark'] .tabs__tab[aria-selected='true'] { background: var(--surface-2); }
+
+/* ---------------------------------------------------------------- Touch */
+
+a, button, summary, [role='option'] { -webkit-tap-highlight-color: transparent; }
+
+@media (pointer: coarse) {
+  .icon-btn, .send-btn, .theme-toggle, .composer__mic { width: 2.5rem; height: 2.5rem; }
+  .select__trigger, .ghost-btn { height: 2.5rem; }
+  .select__option, .cmdk__item { height: 2.75rem; }
+  .nav-item, .recent-item { min-height: 2.5rem; }
+  .view-switch button { width: 2.25rem; height: 2.25rem; }
+}
+
+/* ---------------------------------------------------------------- Responsive */
+
+@media (max-width: 860px) {
+  .app-shell { grid-template-columns: minmax(0, 1fr); }
+  .sidebar { display: none; }
+  .topbar { padding: 0 var(--space-4); }
+  .topbar__brand { display: inline-flex; }
+  /* The brand replaces the page title on phones; the title stays for screen readers. */
+  .topbar__title {
+    position: absolute;
+    width: 1px; height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+  .search-btn { width: 2rem; padding: 0; justify-content: center; }
+  /* Round, hairline-bordered top-bar buttons, as on canvasui.dev. */
+  .search-btn, .theme-toggle, .topbar__menu-btn {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-full);
+    background: transparent;
+  }
+  .search-btn:hover, .theme-toggle:hover, .topbar__menu-btn:hover { border-color: var(--border-strong); }
+  .search-btn__label { display: none; }
+
+  .site-footer { margin-bottom: calc(var(--footer-inset) + env(safe-area-inset-bottom, 0px)); }
+  .site-footer__inner { padding: var(--space-12) var(--space-5) var(--space-6); }
+  .site-footer__top, .site-footer__columns { flex-direction: column; gap: var(--space-10); }
+  .site-footer__bottom { margin-top: var(--space-12); }
+  .composer-dock { padding-inline: var(--space-4); padding-bottom: calc(var(--space-3) + env(safe-area-inset-bottom, 0px)); }
+  .thread, .welcome, .page { padding-inline: var(--space-4); }
+  .welcome__title { font-size: var(--text-2xl); }
+  .page { padding-top: var(--space-6); }
+  .page__head--row { flex-direction: column; align-items: flex-start; }
+  .form-grid--lookup { grid-template-columns: minmax(0, 1fr); }
+  .form-grid__submit { width: 100%; }
+  .suggest { grid-template-columns: minmax(0, 1fr) auto; }
+  .suggest__tag { display: none; }
+  .toast { top: auto; right: var(--space-4); bottom: calc(var(--space-4) + env(safe-area-inset-bottom, 0px)); }
+
+  /* iOS zooms into any field under 16px on focus */
+  .input, .search-field__input, .cmdk__input, .composer__input { font-size: 16px; }
+  .composer__attach-label { display: none; }
+  .composer { padding: var(--space-3) var(--space-2) var(--space-2) var(--space-3); border-radius: var(--radius-lg); }
+  .composer__bar { margin-left: 0; }
+  .msg-error { max-width: none; }
+  .cmdk-overlay { padding: calc(env(safe-area-inset-top, 0px) + var(--space-3)) var(--space-3) 0; }
+  .cmdk { max-height: 70dvh; }
+  .tabs { display: flex; width: 100%; }
+  .tabs__tab { flex: 1; }
+
+  .topbar__menu-btn { display: inline-grid; }
+  .mobile-menu:not([hidden]) {
+    position: absolute;
+    inset: 100% 0 auto 0;
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-2) var(--space-4) var(--space-4);
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+  }
+  .mobile-menu__link {
+    display: flex;
+    align-items: center;
+    height: 2.75rem;
+    font-size: var(--text-md);
+    color: var(--text-muted);
+    text-align: left;
+  }
+  .mobile-menu__link:hover, .mobile-menu__link--active { color: var(--text); }
+  .mobile-menu__link--active { font-weight: 500; }
+}
+
+@media (max-width: 520px) {
+  .spec-list__row { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .ratio { grid-template-columns: minmax(0, 1fr) auto; }
+  .ratio .status { grid-column: 2; }
+  .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Phones with touch: the icon-only search button matches the other 40px top-bar buttons, and
+   no hover fill, since touch keeps :hover after a tap and the button would look stuck pressed. */
+@media (max-width: 860px) and (pointer: coarse) {
+  .search-btn { width: 2.5rem; height: 2.5rem; }
+  .search-btn:hover, .theme-toggle:hover, .topbar__menu-btn:hover { background: transparent; border-color: var(--border); }
+}

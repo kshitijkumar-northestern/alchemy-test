@@ -1,0 +1,8 @@
+{
+  // webpack.config.js names these as loader/preset strings, which fallow doesn't trace.
+  "ignoreDependencies": ["babel-loader", "@babel/preset-env", "@babel/preset-react", "style-loader"],
+  "health": {
+    // Build configuration, not application code.
+    "ignore": ["client/webpack.config.js"]
+  }
+}

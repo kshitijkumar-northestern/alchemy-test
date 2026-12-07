@@ -1,0 +1,62 @@
+/* Site footer: canvasui.dev's dark panel (the same in both themes), minus its animated
+   background and dotted lines. Hidden in an open chat, where the composer is docked. */
+
+.site-footer {
+  --footer-bg: oklch(0.145 0.004 285);
+  --footer-text: oklch(0.985 0 0);
+  --footer-muted: oklch(0.708 0.005 285);
+  --footer-inset: 10px;
+
+  flex: none;
+  margin: var(--space-6) var(--footer-inset) var(--footer-inset);
+  border-radius: 18px;
+  background: var(--footer-bg);
+  color: var(--footer-text);
+}
+.app-main:has(.chat-page--thread) > .site-footer { display: none; }
+
+.site-footer__inner {
+  max-width: calc(var(--content-w) + 2 * var(--space-6));
+  margin: 0 auto;
+  padding: var(--space-16) var(--space-6) var(--space-8);
+}
+
+.site-footer__top {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-12);
+}
+.site-footer__brand { color: var(--footer-text); }
+.site-footer__tagline {
+  max-width: 34ch;
+  margin-top: var(--space-5);
+  font-size: var(--text-sm);
+  line-height: 1.7;
+  color: var(--footer-muted);
+}
+
+.site-footer__columns { display: flex; gap: var(--space-16); }
+.site-footer__heading {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--footer-text);
+}
+.site-footer__column ul { display: grid; gap: var(--space-3); }
+.site-footer__link {
+  font-size: var(--text-sm);
+  color: var(--footer-muted);
+  transition: color var(--dur-fast) var(--ease-out);
+}
+.site-footer__link:hover { color: var(--footer-text); }
+.site-footer__link:focus-visible, .site-footer__brand:focus-visible { outline-color: var(--footer-text); }
+
+.site-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-6);
+  margin-top: var(--space-16);
+  font-size: var(--text-xs);
+  color: var(--footer-muted);
+}

@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+google-genai>=2.33,<3
+httpx
+yfinance
+statsmodels
+numpy
+scipy
+pandas
+openpyxl
+sentence-transformers
+torch
+pydantic
+python-multipart
+python-dotenv
+arcis>=1.7,<2

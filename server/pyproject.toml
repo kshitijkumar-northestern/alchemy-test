@@ -1,0 +1,39 @@
+[project]
+name = "alchemy-api"
+version = "0.1.0"
+description = "Alchemy API: an educational RAG chatbot over George Soros's investment philosophy."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "slow: loads the sentence-transformers model (a few seconds, downloads it once)",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::FutureWarning",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = ["data"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes
+    "W",   # pycodestyle warnings
+    "I",   # import order
+    "B",   # bugbear
+    "UP",  # pyupgrade
+    "SIM", # simplify
+]
+ignore = [
+    "B008",  # FastAPI dependency defaults like File(...) are idiomatic
+    "B904",  # `raise ... from` is used where the cause matters; HTTP errors don't need it
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "evals"]

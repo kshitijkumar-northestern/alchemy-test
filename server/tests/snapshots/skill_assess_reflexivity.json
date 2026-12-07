@@ -1,0 +1,17 @@
+{
+  "direction": "Self-Reinforcing (Bullish Reflexivity)",
+  "eps_growth": "15.0%",
+  "interpretation": "Bullish bias is pushing prices higher, reinforcing the narrative \u2014 a classic Soros reflexivity loop. These loops eventually reverse sharply when the prevailing bias is challenged by reality.",
+  "note": "Educational analysis based on Soros reflexivity theory. Not investment advice.",
+  "pe_ratio": 62.0,
+  "peg_ratio": 3.4,
+  "price_momentum_12m": "65.1%",
+  "reflexivity_score": 100,
+  "signals": [
+    "Strong 12-month price momentum: 65.1%",
+    "Elevated P/E (62.0x) \u2014 narrative premium present",
+    "Price (65.1%) outrunning earnings growth (15.0%) \u2014 reflexivity gap",
+    "High PEG ratio (3.4) \u2014 speculative premium above growth"
+  ],
+  "ticker": "TSLA"
+}

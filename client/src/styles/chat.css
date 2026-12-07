@@ -1,0 +1,57 @@
+/* Chat page: welcome screen and suggested prompts. */
+
+/* ---------------------------------------------------------------- Chat */
+
+.chat-page { flex: 1; display: flex; flex-direction: column; }
+
+.welcome {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: calc(var(--chat-w) + 2 * var(--space-6));
+  margin: 0 auto;
+  padding: clamp(2.5rem, 12vh, 7rem) var(--space-6) var(--space-12);
+  animation: fade-up 400ms var(--ease-out);
+}
+.welcome__mark { color: var(--text); margin-bottom: var(--space-6); }
+.welcome__title {
+  font-size: var(--text-3xl);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+}
+.welcome__lede {
+  max-width: 54ch;
+  margin: var(--space-3) 0 var(--space-8);
+  font-size: var(--text-md);
+  line-height: 1.55;
+  color: var(--text-muted);
+  text-wrap: pretty;
+}
+.welcome__suggest { margin-top: var(--space-10); }
+.welcome__suggest .eyebrow { margin-bottom: var(--space-2); }
+
+.suggest-list { border-top: 1px solid var(--border); }
+.suggest-list li { border-bottom: 1px solid var(--border); }
+.suggest {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: 0.8125rem var(--space-1);
+  text-align: left;
+  color: var(--text-muted);
+  transition: color var(--dur-fast) var(--ease-out);
+}
+.suggest__tag {
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-subtle);
+}
+.suggest__text { font-size: var(--text-base); color: var(--text); }
+.suggest__arrow { color: var(--text-subtle); transition: transform var(--dur) var(--ease-out), color var(--dur) var(--ease-out); }
+.suggest:hover:not(:disabled) .suggest__arrow { transform: translateX(3px); color: var(--text); }
+.suggest:disabled { opacity: 0.5; }
