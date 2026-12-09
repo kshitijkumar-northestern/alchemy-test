@@ -28,15 +28,13 @@ class ChatResponse(BaseModel):
 
 
 class PairsRequest(BaseModel):
+    # In the professor's model stock1 is y and stock2 is X: the spread is y - (a + beta * X).
     stock1: str
     stock2: str
     start_date: str | None = None
     end_date: str | None = None
-    # Trades open beyond +/-z_threshold and close inside +/-exit_z.
-    z_threshold: float = Field(default=1.0, gt=0, allow_inf_nan=False)
-    exit_z: float = Field(default=0.25, ge=0, allow_inf_nan=False)
-    # The rolling mean and std need at least 2 points (a cleared form field arrives as 0).
-    rolling_window: int = Field(default=60, ge=2)
+    # The Engle-Granger cointegration test is optional; the backtest runs either way.
+    run_cointegration: bool = True
 
 
 class SavedMessage(BaseModel):

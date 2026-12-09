@@ -6,11 +6,14 @@ import os
 from pathlib import Path
 
 import pytest
+import yfinance
 from fastapi.testclient import TestClient
 
 from app import config
 from app.main import create_app
 from app.services import knowledge_base
+
+from .market_fakes import recorded_gold_bitcoin
 
 # The security middleware blocks unknown user agents (bot detection), so tests act as a browser.
 BROWSER_HEADERS = {
@@ -58,6 +61,16 @@ def fake_kb(monkeypatch):
     monkeypatch.setattr(knowledge_base, "_service", kb)
     monkeypatch.setattr(knowledge_base, "_error", None)
     return kb
+
+
+@pytest.fixture
+def recorded(monkeypatch):
+    """yf.download answers with the recorded 2025 GC=F and BTC-USD prices."""
+
+    def download(symbols, start, end, **kwargs):
+        return recorded_gold_bitcoin(start, end)
+
+    monkeypatch.setattr(yfinance, "download", download)
 
 
 @pytest.fixture

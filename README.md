@@ -19,7 +19,7 @@ server/
 │   │                      # pairs, financials, uploads, history
 │   ├── rag/               # retrieval over the Q&A corpus, ticker detection
 │   ├── skills/            # tools Gemini can call: declarations, handlers, registry
-│   ├── market/            # yfinance prices, statements, snapshot, pairs statistics
+│   ├── market/            # yfinance prices, statements, snapshot, pairs statistics and model
 │   └── utils/             # JSON-safe numeric conversion
 ├── data/
 │   ├── corpus/soros_qa.xlsx   # Q&A knowledge base
@@ -28,7 +28,7 @@ server/
 ├── evals/
 │   ├── retrieval/         # retrieval quality on golden questions (no LLM calls)
 │   └── reference/         # end-to-end answer quality, RAG vs. plain Gemini
-├── tests/                 # pytest suite; snapshots/ pins analysis outputs
+├── tests/                 # pytest suite; snapshots/ pins analysis outputs, fixtures/ holds recorded prices
 ├── pyproject.toml         # pytest and ruff configuration
 ├── requirements.txt
 ├── requirements-dev.txt   # + pytest, ruff
@@ -143,6 +143,19 @@ To add new knowledge:
 
 Users can upload CSV/XLSX files (max 10MB) through the chat UI. These files are used as conversation context for analysis — they are **not** added to the RAG corpus.
 
+## Pairs Trading Model
+
+The Pairs page and the chat's `run_pairs_backtest` tool run the professor's model from the assignment notebook, step for step (`server/app/market/pairs_model.py`), so they report the same numbers for the same window. Stock A (`ticker1` in chat) is y and stock B (`ticker2`) is X.
+
+1. **Cointegration (optional).** Engle–Granger test, `statsmodels` `coint(y, X)` on raw closing prices; p < 0.05 reads as cointegrated. The checkbox on the form skips it.
+2. **Spread.** One OLS of `y ~ const + X` over the whole window. The hedge ratio is its slope and the spread is its residual.
+3. **Positions.** Short the spread (short y, long X) above mean + 1.2σ, long it below mean − 1.2σ, flat once it is within 0.1σ of the mean, otherwise hold. A position can flip straight from short to long.
+4. **P&L.** `strategy_return = position.shift(1) * (ret_y − beta * ret_X)`: each day's return goes to the position held at the previous close. Cumulative P&L is `(1 + strategy_return).cumprod()`.
+
+The reference result, GC=F (X) against BTC-USD (y) from 2025-01-01 to 2025-12-31, is a hedge ratio of 3.525853845458681 and a final return of −6.84%. `tests/test_pairs.py` pins it, along with rows of the notebook's daily table and its Gold vs Bitcoin cointegration test, on recorded Yahoo Finance prices (`tests/fixtures/gold_bitcoin_2025.csv`); `tests/test_skills.py` checks that the chat tool and the Pairs page agree on them.
+
+Two properties of the model are worth knowing when reading results. The hedge ratio is fitted on price levels but applied to returns, so a large ratio levers the X leg: pairs with very different prices (BTC-USD against a stock, gold against silver) can show very large gains or losses, and a single day can lose more than the whole portfolio. The mean, σ, and hedge ratio are fitted on the whole window, so the backtest is in-sample.
+
 ## API Endpoints
 
 ### Chat & RAG
@@ -158,7 +171,7 @@ Users can upload CSV/XLSX files (max 10MB) through the chat UI. These files are 
 | Endpoint | Method | Description |
 |---|---|---|
 | `GET /api/financials/{symbol}` | GET | Financial statements, risk ratios, and diagnostics |
-| `POST /api/pairs` | POST | Pairs trading backtest with cointegration analysis |
+| `POST /api/pairs` | POST | Pairs trading backtest (see [Pairs Trading Model](#pairs-trading-model)). Body: `{ "stock1": "BTC-USD", "stock2": "GC=F", "start_date": "2025-01-01", "end_date": "2025-12-31", "run_cointegration": true }`. `stock1` is y and `stock2` is X. Either date is optional: the end defaults to today (and never passes it), the start to 365 days before the end |
 
 ### Chat History
 
@@ -208,7 +221,7 @@ The chatbot runs an agentic tool-calling loop: Gemini decides which skills to in
 |---|---|---|
 | `get_market_snapshot` | Questions about price / technicals | Live price, 20/50-day MA, volatility via yfinance |
 | `analyze_financials` | Questions about fundamentals | Gross margin, net margin, D/E ratio evaluated against Soros criteria |
-| `run_pairs_backtest` | Questions about two stocks together | Cointegration test + current z-score of the price spread |
+| `run_pairs_backtest` | Questions about two stocks together | The Pairs page's model (see [Pairs Trading Model](#pairs-trading-model)): cointegration, hedge ratio, z-score, current position, and backtest return; optional `start_date`/`end_date` |
 | `calculate_position_size` | Questions about how much to invest | Kelly criterion sizing with Soros-style asymmetric risk management |
 | `assess_reflexivity` | Questions about over/undervaluation | Reflexivity score (0–100) based on momentum vs. earnings divergence |
 
@@ -257,7 +270,7 @@ pytest -m "not slow"        # skip the tests that load the embedding model
 ruff check . && ruff format --check .
 ```
 
-Tests never call Gemini, Ollama, or Yahoo Finance: they use a fake Gemini client built from real `google-genai` response types, and deterministic stand-ins for `yfinance`. Analysis outputs (pairs backtest, financial ratios, every skill) are pinned as JSON in `tests/snapshots/`; after an intended change, refresh them with `UPDATE_SNAPSHOTS=1 pytest` and review the diff.
+Tests never call Gemini, Ollama, or Yahoo Finance: they use a fake Gemini client built from real `google-genai` response types, and deterministic stand-ins for `yfinance` (synthetic prices, plus real 2025 GC=F and BTC-USD prices recorded in `tests/fixtures/`). Analysis outputs (pairs backtest, financial ratios, every skill) are pinned as JSON in `tests/snapshots/`; after an intended change, refresh them with `UPDATE_SNAPSHOTS=1 pytest` and review the diff.
 
 From `client/`: `npm run lint`, `npm test` (Vitest), and `npm run build`. CI (`.github/workflows/ci.yml`) runs all of these on pushes to `main` and on pull requests.
 

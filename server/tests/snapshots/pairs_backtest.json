@@ -1,1052 +1,1311 @@
 {
   "cointegrationInterpretation": "Cointegrated (p < 0.05)",
-  "cointegrationPValue": 3.2906446221782473e-18,
-  "cointegrationTestStatistic": -10.754638367574103,
-  "cumulativeReturn": 0.05425080719844044,
+  "cointegrationPValue": 2.295293132743655e-19,
+  "cointegrationTestStatistic": -11.233364956345351,
+  "cumulativeReturn": 1.596682659951059,
   "dateRange": {
     "end": "2025-12-31",
     "start": "2025-01-01"
   },
-  "entryZ": 1.0,
-  "exitZ": 0.25,
-  "hedgeRatio": 2.013974922193526,
-  "latestZScore": 0.31236674999349767,
+  "entryZ": 1.2,
+  "exitZ": 0.1,
+  "hedgeRatio": 2.013974922193529,
+  "latestZScore": 0.23689785259682702,
   "pnlSeries": [
     {
       "cumulativeReturn": 0.0,
-      "date": "2025-01-03"
+      "date": "2025-01-03",
+      "position": 0
     },
     {
       "cumulativeReturn": 0.0,
-      "date": "2025-01-06"
+      "date": "2025-01-06",
+      "position": 0
     },
     {
       "cumulativeReturn": 0.0,
-      "date": "2025-01-07"
+      "date": "2025-01-07",
+      "position": 0
     },
     {
       "cumulativeReturn": 0.0,
-      "date": "2025-01-08"
+      "date": "2025-01-08",
+      "position": 0
     },
     {
       "cumulativeReturn": 0.0,
-      "date": "2025-01-09"
+      "date": "2025-01-09",
+      "position": 0
     },
     {
       "cumulativeReturn": 0.0,
-      "date": "2025-01-10"
+      "date": "2025-01-10",
+      "position": 0
     },
     {
       "cumulativeReturn": 0.0,
-      "date": "2025-01-13"
+      "date": "2025-01-13",
+      "position": 0
     },
     {
       "cumulativeReturn": 0.0,
-      "date": "2025-01-14"
+      "date": "2025-01-14",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-15"
+      "cumulativeReturn": 0.014806952564633047,
+      "date": "2025-01-15",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-16"
+      "cumulativeReturn": 0.01011603724657073,
+      "date": "2025-01-16",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-17"
+      "cumulativeReturn": -0.0031347090902481556,
+      "date": "2025-01-17",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-20"
+      "cumulativeReturn": 0.01682228648983486,
+      "date": "2025-01-20",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-21"
+      "cumulativeReturn": 0.00795500630233037,
+      "date": "2025-01-21",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-22"
+      "cumulativeReturn": 0.020951666380797818,
+      "date": "2025-01-22",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-23"
+      "cumulativeReturn": 0.02015960782090298,
+      "date": "2025-01-23",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-24"
+      "cumulativeReturn": 0.0074734997434606765,
+      "date": "2025-01-24",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-27"
+      "cumulativeReturn": 0.02322895403645031,
+      "date": "2025-01-27",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-28"
+      "cumulativeReturn": 0.0660844008641559,
+      "date": "2025-01-28",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-29"
+      "cumulativeReturn": 0.07979588246799119,
+      "date": "2025-01-29",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-30"
+      "cumulativeReturn": 0.1044921822142102,
+      "date": "2025-01-30",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-01-31"
+      "cumulativeReturn": 0.1044921822142102,
+      "date": "2025-01-31",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-02-03"
+      "cumulativeReturn": 0.1044921822142102,
+      "date": "2025-02-03",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-02-04"
+      "cumulativeReturn": 0.1044921822142102,
+      "date": "2025-02-04",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-02-05"
+      "cumulativeReturn": 0.1044921822142102,
+      "date": "2025-02-05",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-02-06"
+      "cumulativeReturn": 0.1088986572799755,
+      "date": "2025-02-06",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-02-07"
+      "cumulativeReturn": 0.07732493901647763,
+      "date": "2025-02-07",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-02-10"
+      "cumulativeReturn": 0.07732493901647763,
+      "date": "2025-02-10",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-02-11"
+      "cumulativeReturn": 0.09372117426112747,
+      "date": "2025-02-11",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0,
-      "date": "2025-02-12"
+      "cumulativeReturn": 0.09389623451604168,
+      "date": "2025-02-12",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.008455745485635102,
-      "date": "2025-02-13"
+      "cumulativeReturn": 0.08464652636927927,
+      "date": "2025-02-13",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.041690021838740376,
-      "date": "2025-02-14"
+      "cumulativeReturn": 0.12039171654163838,
+      "date": "2025-02-14",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.050260913968754206,
-      "date": "2025-02-17"
+      "cumulativeReturn": 0.11117327694394596,
+      "date": "2025-02-17",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.06118088997817117,
-      "date": "2025-02-18"
+      "cumulativeReturn": 0.09961997112712662,
+      "date": "2025-02-18",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04394680760786729,
-      "date": "2025-02-19"
+      "cumulativeReturn": 0.11747832245762013,
+      "date": "2025-02-19",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04394680760786729,
-      "date": "2025-02-20"
+      "cumulativeReturn": 0.11043366541853383,
+      "date": "2025-02-20",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04394680760786729,
-      "date": "2025-02-21"
+      "cumulativeReturn": 0.10901976666666546,
+      "date": "2025-02-21",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04394680760786729,
-      "date": "2025-02-24"
+      "cumulativeReturn": 0.12624808139231436,
+      "date": "2025-02-24",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04394680760786729,
-      "date": "2025-02-25"
+      "cumulativeReturn": 0.11716302136903378,
+      "date": "2025-02-25",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04394680760786729,
-      "date": "2025-02-26"
+      "cumulativeReturn": 0.11321215916300331,
+      "date": "2025-02-26",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.03337139146762835,
-      "date": "2025-02-27"
+      "cumulativeReturn": 0.11321215916300331,
+      "date": "2025-02-27",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.042020030158147925,
-      "date": "2025-02-28"
+      "cumulativeReturn": 0.12252901255181303,
+      "date": "2025-02-28",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.042020030158147925,
-      "date": "2025-03-03"
+      "cumulativeReturn": 0.109665142483798,
+      "date": "2025-03-03",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.042020030158147925,
-      "date": "2025-03-04"
+      "cumulativeReturn": 0.109665142483798,
+      "date": "2025-03-04",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.042020030158147925,
-      "date": "2025-03-05"
+      "cumulativeReturn": 0.109665142483798,
+      "date": "2025-03-05",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.0021786425320899916,
-      "date": "2025-03-06"
+      "cumulativeReturn": 0.109665142483798,
+      "date": "2025-03-06",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.022671901673992245,
-      "date": "2025-03-07"
+      "cumulativeReturn": 0.1323563617540473,
+      "date": "2025-03-07",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.022671901673992245,
-      "date": "2025-03-10"
+      "cumulativeReturn": 0.13812351861884742,
+      "date": "2025-03-10",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.022671901673992245,
-      "date": "2025-03-11"
+      "cumulativeReturn": 0.13213762620842462,
+      "date": "2025-03-11",
+      "position": -1
     },
     {
-      "cumulativeReturn": -0.011061994274438325,
-      "date": "2025-03-12"
+      "cumulativeReturn": 0.16948236289210938,
+      "date": "2025-03-12",
+      "position": -1
     },
     {
-      "cumulativeReturn": -0.011061994274438325,
-      "date": "2025-03-13"
+      "cumulativeReturn": 0.17141396322659874,
+      "date": "2025-03-13",
+      "position": 0
     },
     {
-      "cumulativeReturn": -0.011061994274438325,
-      "date": "2025-03-14"
+      "cumulativeReturn": 0.17141396322659874,
+      "date": "2025-03-14",
+      "position": 0
     },
     {
-      "cumulativeReturn": -0.011061994274438325,
-      "date": "2025-03-17"
+      "cumulativeReturn": 0.17141396322659874,
+      "date": "2025-03-17",
+      "position": 0
     },
     {
-      "cumulativeReturn": -0.011061994274438325,
-      "date": "2025-03-18"
+      "cumulativeReturn": 0.17141396322659874,
+      "date": "2025-03-18",
+      "position": 0
     },
     {
-      "cumulativeReturn": -0.011061994274438325,
-      "date": "2025-03-19"
+      "cumulativeReturn": 0.17141396322659874,
+      "date": "2025-03-19",
+      "position": 0
     },
     {
-      "cumulativeReturn": -0.011061994274438325,
-      "date": "2025-03-20"
+      "cumulativeReturn": 0.17141396322659874,
+      "date": "2025-03-20",
+      "position": 0
     },
     {
-      "cumulativeReturn": -0.02333983081401203,
-      "date": "2025-03-21"
+      "cumulativeReturn": 0.17141396322659874,
+      "date": "2025-03-21",
+      "position": 1
     },
     {
-      "cumulativeReturn": -0.0212378299248146,
-      "date": "2025-03-24"
+      "cumulativeReturn": 0.17393511978648268,
+      "date": "2025-03-24",
+      "position": 1
     },
     {
-      "cumulativeReturn": -0.044071154825167325,
-      "date": "2025-03-25"
+      "cumulativeReturn": 0.14654864856645156,
+      "date": "2025-03-25",
+      "position": 1
     },
     {
-      "cumulativeReturn": -0.02314422207926836,
-      "date": "2025-03-26"
+      "cumulativeReturn": 0.17164857789650867,
+      "date": "2025-03-26",
+      "position": 1
     },
     {
-      "cumulativeReturn": -0.03805315270088416,
-      "date": "2025-03-27"
+      "cumulativeReturn": 0.15376668810725524,
+      "date": "2025-03-27",
+      "position": 1
     },
     {
-      "cumulativeReturn": -0.022386504864269408,
-      "date": "2025-03-28"
+      "cumulativeReturn": 0.17255738994171232,
+      "date": "2025-03-28",
+      "position": 1
     },
     {
-      "cumulativeReturn": -0.01686983987191104,
-      "date": "2025-03-31"
+      "cumulativeReturn": 0.17917412174503555,
+      "date": "2025-03-31",
+      "position": -1
     },
     {
-      "cumulativeReturn": -0.015567322737296996,
-      "date": "2025-04-01"
+      "cumulativeReturn": 0.17761187234962872,
+      "date": "2025-04-01",
+      "position": -1
     },
     {
-      "cumulativeReturn": -0.010395862130937128,
-      "date": "2025-04-02"
+      "cumulativeReturn": 0.1714255951687742,
+      "date": "2025-04-02",
+      "position": -1
     },
     {
-      "cumulativeReturn": -0.010395862130937128,
-      "date": "2025-04-03"
+      "cumulativeReturn": 0.161104443353272,
+      "date": "2025-04-03",
+      "position": -1
     },
     {
-      "cumulativeReturn": -0.010395862130937128,
-      "date": "2025-04-04"
+      "cumulativeReturn": 0.1765663454749251,
+      "date": "2025-04-04",
+      "position": 0
     },
     {
-      "cumulativeReturn": -0.03273285905335965,
-      "date": "2025-04-07"
+      "cumulativeReturn": 0.1765663454749251,
+      "date": "2025-04-07",
+      "position": 0
     },
     {
-      "cumulativeReturn": -0.0055569470243260755,
-      "date": "2025-04-08"
+      "cumulativeReturn": 0.1765663454749251,
+      "date": "2025-04-08",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.016764977190147246,
-      "date": "2025-04-09"
+      "cumulativeReturn": 0.1765663454749251,
+      "date": "2025-04-09",
+      "position": -1
     },
     {
-      "cumulativeReturn": -0.009888869147871349,
-      "date": "2025-04-10"
+      "cumulativeReturn": 0.20740928291110317,
+      "date": "2025-04-10",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.016173677818995147,
-      "date": "2025-04-11"
+      "cumulativeReturn": 0.17562682924146467,
+      "date": "2025-04-11",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.015605395613686346,
-      "date": "2025-04-14"
+      "cumulativeReturn": 0.17628428359373172,
+      "date": "2025-04-14",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.02813428141281804,
-      "date": "2025-04-15"
+      "cumulativeReturn": 0.16177320328625244,
+      "date": "2025-04-15",
+      "position": -1
     },
     {
-      "cumulativeReturn": -0.002182484258788975,
-      "date": "2025-04-16"
+      "cumulativeReturn": 0.19603060195910116,
+      "date": "2025-04-16",
+      "position": 1
     },
     {
-      "cumulativeReturn": -0.010093198785618096,
-      "date": "2025-04-17"
+      "cumulativeReturn": 0.18654845065569203,
+      "date": "2025-04-17",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.012879362304677011,
-      "date": "2025-04-18"
+      "cumulativeReturn": 0.21408443357433016,
+      "date": "2025-04-18",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0005339982561904932,
-      "date": "2025-04-21"
+      "cumulativeReturn": 0.22888216257926475,
+      "date": "2025-04-21",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.019699042223987995,
-      "date": "2025-04-22"
+      "cumulativeReturn": 0.2053431516929567,
+      "date": "2025-04-22",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0024948832666380483,
-      "date": "2025-04-23"
+      "cumulativeReturn": 0.22567946105601266,
+      "date": "2025-04-23",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0024948832666380483,
-      "date": "2025-04-24"
+      "cumulativeReturn": 0.23076915715676027,
+      "date": "2025-04-24",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0024948832666380483,
-      "date": "2025-04-25"
+      "cumulativeReturn": 0.22303059323856655,
+      "date": "2025-04-25",
+      "position": -1
     },
     {
-      "cumulativeReturn": -0.003848972408226903,
-      "date": "2025-04-28"
+      "cumulativeReturn": 0.21529117262011122,
+      "date": "2025-04-28",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.011114653486134829,
-      "date": "2025-04-29"
+      "cumulativeReturn": 0.2335465997151076,
+      "date": "2025-04-29",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.011659505960404992,
-      "date": "2025-04-30"
+      "cumulativeReturn": 0.23421131257894068,
+      "date": "2025-04-30",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.002998548370753751,
-      "date": "2025-05-01"
+      "cumulativeReturn": 0.22364505805166646,
+      "date": "2025-05-01",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.002998548370753751,
-      "date": "2025-05-02"
+      "cumulativeReturn": 0.2375876139051325,
+      "date": "2025-05-02",
+      "position": 0
     },
     {
-      "cumulativeReturn": -0.014423698864956203,
-      "date": "2025-05-05"
+      "cumulativeReturn": 0.2375876139051325,
+      "date": "2025-05-05",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.005178494666107314,
-      "date": "2025-05-06"
+      "cumulativeReturn": 0.262202077434214,
+      "date": "2025-05-06",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.02890926060198873,
-      "date": "2025-05-07"
+      "cumulativeReturn": 0.29200078703884436,
+      "date": "2025-05-07",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.02787955670013642,
-      "date": "2025-05-08"
+      "cumulativeReturn": 0.2907077884212288,
+      "date": "2025-05-08",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.033972588780072366,
-      "date": "2025-05-09"
+      "cumulativeReturn": 0.2983588054196804,
+      "date": "2025-05-09",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.02296961049435642,
-      "date": "2025-05-12"
+      "cumulativeReturn": 0.28454237169781926,
+      "date": "2025-05-12",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04101216440790045,
-      "date": "2025-05-13"
+      "cumulativeReturn": 0.3071983966254701,
+      "date": "2025-05-13",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04101216440790045,
-      "date": "2025-05-14"
+      "cumulativeReturn": 0.302849319100823,
+      "date": "2025-05-14",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04101216440790045,
-      "date": "2025-05-15"
+      "cumulativeReturn": 0.3118174885460656,
+      "date": "2025-05-15",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04101216440790045,
-      "date": "2025-05-16"
+      "cumulativeReturn": 0.29613882376383227,
+      "date": "2025-05-16",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04101216440790045,
-      "date": "2025-05-19"
+      "cumulativeReturn": 0.29934152490370236,
+      "date": "2025-05-19",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.04101216440790045,
-      "date": "2025-05-20"
+      "cumulativeReturn": 0.29934152490370236,
+      "date": "2025-05-20",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.04101216440790045,
-      "date": "2025-05-21"
+      "cumulativeReturn": 0.29934152490370236,
+      "date": "2025-05-21",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.04101216440790045,
-      "date": "2025-05-22"
+      "cumulativeReturn": 0.29934152490370236,
+      "date": "2025-05-22",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.016706122746203533,
-      "date": "2025-05-23"
+      "cumulativeReturn": 0.29934152490370236,
+      "date": "2025-05-23",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.02952906349420359,
-      "date": "2025-05-26"
+      "cumulativeReturn": 0.31572913093114763,
+      "date": "2025-05-26",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.02952906349420359,
-      "date": "2025-05-27"
+      "cumulativeReturn": 0.3622443398799431,
+      "date": "2025-05-27",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.02665107082518481,
-      "date": "2025-05-28"
+      "cumulativeReturn": 0.36605242006204164,
+      "date": "2025-05-28",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.0525965382492688,
-      "date": "2025-05-29"
+      "cumulativeReturn": 0.4005752190650398,
+      "date": "2025-05-29",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.02977474715461148,
-      "date": "2025-05-30"
+      "cumulativeReturn": 0.37020875489727834,
+      "date": "2025-05-30",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.027524951159692446,
-      "date": "2025-06-02"
+      "cumulativeReturn": 0.36721519715322914,
+      "date": "2025-06-02",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.048888665976095425,
-      "date": "2025-06-03"
+      "cumulativeReturn": 0.39564155850987337,
+      "date": "2025-06-03",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.05057697926160887,
-      "date": "2025-06-04"
+      "cumulativeReturn": 0.39788801255354844,
+      "date": "2025-06-04",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.05057697926160887,
-      "date": "2025-06-05"
+      "cumulativeReturn": 0.3748991245028268,
+      "date": "2025-06-05",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.030082866039677025,
-      "date": "2025-06-06"
+      "cumulativeReturn": 0.34807830234270276,
+      "date": "2025-06-06",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.05528373415964016,
-      "date": "2025-06-09"
+      "cumulativeReturn": 0.38105889510155144,
+      "date": "2025-06-09",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.05378569696716218,
-      "date": "2025-06-10"
+      "cumulativeReturn": 0.37909840094922553,
+      "date": "2025-06-10",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.06454080260420847,
-      "date": "2025-06-11"
+      "cumulativeReturn": 0.39317370015738384,
+      "date": "2025-06-11",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.09364361866950999,
-      "date": "2025-06-12"
+      "cumulativeReturn": 0.4312608057370939,
+      "date": "2025-06-12",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.09364361866950999,
-      "date": "2025-06-13"
+      "cumulativeReturn": 0.45985101769832104,
+      "date": "2025-06-13",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.09364361866950999,
-      "date": "2025-06-16"
+      "cumulativeReturn": 0.4545264175210222,
+      "date": "2025-06-16",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.07548154922214279,
-      "date": "2025-06-17"
+      "cumulativeReturn": 0.47868164446797357,
+      "date": "2025-06-17",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.07548154922214279,
-      "date": "2025-06-18"
+      "cumulativeReturn": 0.46901331179971284,
+      "date": "2025-06-18",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.07548154922214279,
-      "date": "2025-06-19"
+      "cumulativeReturn": 0.46901331179971284,
+      "date": "2025-06-19",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.07560471152751225,
-      "date": "2025-06-20"
+      "cumulativeReturn": 0.46901331179971284,
+      "date": "2025-06-20",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.07560471152751225,
-      "date": "2025-06-23"
+      "cumulativeReturn": 0.46901331179971284,
+      "date": "2025-06-23",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.09399633193891899,
-      "date": "2025-06-24"
+      "cumulativeReturn": 0.46901331179971284,
+      "date": "2025-06-24",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.13219000986528684,
-      "date": "2025-06-25"
+      "cumulativeReturn": 0.46901331179971284,
+      "date": "2025-06-25",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.1257947071536445,
-      "date": "2025-06-26"
+      "cumulativeReturn": 0.477311198845642,
+      "date": "2025-06-26",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.16038674126790542,
-      "date": "2025-06-27"
+      "cumulativeReturn": 0.43191819862710945,
+      "date": "2025-06-27",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.1303971938437516,
-      "date": "2025-06-30"
+      "cumulativeReturn": 0.46892532495665984,
+      "date": "2025-06-30",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.1685244968311468,
-      "date": "2025-07-01"
+      "cumulativeReturn": 0.4193797658952121,
+      "date": "2025-07-01",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.1685244968311468,
-      "date": "2025-07-02"
+      "cumulativeReturn": 0.44337268790994067,
+      "date": "2025-07-02",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.1685244968311468,
-      "date": "2025-07-03"
+      "cumulativeReturn": 0.44337268790994067,
+      "date": "2025-07-03",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.1685244968311468,
-      "date": "2025-07-04"
+      "cumulativeReturn": 0.44337268790994067,
+      "date": "2025-07-04",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.15653895207126856,
-      "date": "2025-07-07"
+      "cumulativeReturn": 0.44337268790994067,
+      "date": "2025-07-07",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.18097028042819274,
-      "date": "2025-07-08"
+      "cumulativeReturn": 0.4738632407932568,
+      "date": "2025-07-08",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.18257038384258983,
-      "date": "2025-07-09"
+      "cumulativeReturn": 0.4758601865615215,
+      "date": "2025-07-09",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.18257038384258983,
-      "date": "2025-07-10"
+      "cumulativeReturn": 0.43177697357687683,
+      "date": "2025-07-10",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.18257038384258983,
-      "date": "2025-07-11"
+      "cumulativeReturn": 0.43177697357687683,
+      "date": "2025-07-11",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.1699687818256128,
-      "date": "2025-07-14"
+      "cumulativeReturn": 0.43177697357687683,
+      "date": "2025-07-14",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.19437974389386392,
-      "date": "2025-07-15"
+      "cumulativeReturn": 0.43177697357687683,
+      "date": "2025-07-15",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.16775896996116724,
-      "date": "2025-07-16"
+      "cumulativeReturn": 0.4636889440623857,
+      "date": "2025-07-16",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.1768168303392601,
-      "date": "2025-07-17"
+      "cumulativeReturn": 0.452335667886981,
+      "date": "2025-07-17",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.1653393122701532,
-      "date": "2025-07-18"
+      "cumulativeReturn": 0.46650032668590047,
+      "date": "2025-07-18",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.1653393122701532,
-      "date": "2025-07-21"
+      "cumulativeReturn": 0.4579192964669794,
+      "date": "2025-07-21",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.13765365235563265,
-      "date": "2025-07-22"
+      "cumulativeReturn": 0.49255595327569135,
+      "date": "2025-07-22",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.13505243310976822,
-      "date": "2025-07-23"
+      "cumulativeReturn": 0.48914325797677405,
+      "date": "2025-07-23",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.12746174580070502,
-      "date": "2025-07-24"
+      "cumulativeReturn": 0.4791845807386377,
+      "date": "2025-07-24",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.1460110164764592,
-      "date": "2025-07-25"
+      "cumulativeReturn": 0.5035204797345163,
+      "date": "2025-07-25",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.12580469767815705,
-      "date": "2025-07-28"
+      "cumulativeReturn": 0.4770106000767269,
+      "date": "2025-07-28",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.14555390445545635,
-      "date": "2025-07-29"
+      "cumulativeReturn": 0.5029207671006677,
+      "date": "2025-07-29",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.16918528672046773,
-      "date": "2025-07-30"
+      "cumulativeReturn": 0.5339241926254252,
+      "date": "2025-07-30",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.12383552250078056,
-      "date": "2025-07-31"
+      "cumulativeReturn": 0.5934212640105432,
+      "date": "2025-07-31",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.12558926155716366,
-      "date": "2025-08-01"
+      "cumulativeReturn": 0.5959077889939752,
+      "date": "2025-08-01",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.10875840729365294,
-      "date": "2025-08-04"
+      "cumulativeReturn": 0.5720442960379393,
+      "date": "2025-08-04",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.12562560294069658,
-      "date": "2025-08-05"
+      "cumulativeReturn": 0.595959315335798,
+      "date": "2025-08-05",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.12562560294069658,
-      "date": "2025-08-06"
+      "cumulativeReturn": 0.5856786699558525,
+      "date": "2025-08-06",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.12242350273864844,
-      "date": "2025-08-07"
+      "cumulativeReturn": 0.5901894966252033,
+      "date": "2025-08-07",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.18289111793625779,
-      "date": "2025-08-08"
+      "cumulativeReturn": 0.5045222183308695,
+      "date": "2025-08-08",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.18289111793625779,
-      "date": "2025-08-11"
+      "cumulativeReturn": 0.5214082067959331,
+      "date": "2025-08-11",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.1946234310298116,
-      "date": "2025-08-12"
+      "cumulativeReturn": 0.5214082067959331,
+      "date": "2025-08-12",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.2057510377189795,
-      "date": "2025-08-13"
+      "cumulativeReturn": 0.5355797287158601,
+      "date": "2025-08-13",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.2057510377189795,
-      "date": "2025-08-14"
+      "cumulativeReturn": 0.49919462464549125,
+      "date": "2025-08-14",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.17908332337479926,
-      "date": "2025-08-15"
+      "cumulativeReturn": 0.5323524596758553,
+      "date": "2025-08-15",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.17908332337479926,
-      "date": "2025-08-18"
+      "cumulativeReturn": 0.5171440310580615,
+      "date": "2025-08-18",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.13826723371836014,
-      "date": "2025-08-19"
+      "cumulativeReturn": 0.5696627000662513,
+      "date": "2025-08-19",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.15752109177114626,
-      "date": "2025-08-20"
+      "cumulativeReturn": 0.5431117620065633,
+      "date": "2025-08-20",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.12118379903635423,
-      "date": "2025-08-21"
+      "cumulativeReturn": 0.5915536471844269,
+      "date": "2025-08-21",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.09700802121910912,
-      "date": "2025-08-22"
+      "cumulativeReturn": 0.5572354137318676,
+      "date": "2025-08-22",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.12447642370344503,
-      "date": "2025-08-25"
+      "cumulativeReturn": 0.5962276255296559,
+      "date": "2025-08-25",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.11830232796731166,
-      "date": "2025-08-26"
+      "cumulativeReturn": 0.5874633135628273,
+      "date": "2025-08-26",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.11914519864998363,
-      "date": "2025-08-27"
+      "cumulativeReturn": 0.5886597934890128,
+      "date": "2025-08-27",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.11914519864998363,
-      "date": "2025-08-28"
+      "cumulativeReturn": 0.563291791269485,
+      "date": "2025-08-28",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.11914519864998363,
-      "date": "2025-08-29"
+      "cumulativeReturn": 0.5820946146680515,
+      "date": "2025-08-29",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.11914519864998363,
-      "date": "2025-09-01"
+      "cumulativeReturn": 0.5726176356982431,
+      "date": "2025-09-01",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.11914519864998363,
-      "date": "2025-09-02"
+      "cumulativeReturn": 0.561143939046473,
+      "date": "2025-09-02",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.11914519864998363,
-      "date": "2025-09-03"
+      "cumulativeReturn": 0.5434676834858856,
+      "date": "2025-09-03",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.13888482478014819,
-      "date": "2025-09-04"
+      "cumulativeReturn": 0.5162438031057923,
+      "date": "2025-09-04",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.13888482478014819,
-      "date": "2025-09-05"
+      "cumulativeReturn": 0.5318934155991297,
+      "date": "2025-09-05",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.11910201443524548,
-      "date": "2025-09-08"
+      "cumulativeReturn": 0.5052839145767125,
+      "date": "2025-09-08",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.15040245693172194,
-      "date": "2025-09-09"
+      "cumulativeReturn": 0.5473855746589316,
+      "date": "2025-09-09",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.15040245693172194,
-      "date": "2025-09-10"
+      "cumulativeReturn": 0.5713427333202739,
+      "date": "2025-09-10",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.15040245693172194,
-      "date": "2025-09-11"
+      "cumulativeReturn": 0.5731041133171837,
+      "date": "2025-09-11",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.15040245693172194,
-      "date": "2025-09-12"
+      "cumulativeReturn": 0.5815250260158662,
+      "date": "2025-09-12",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.14199211683346258,
-      "date": "2025-09-15"
+      "cumulativeReturn": 0.5930872086785994,
+      "date": "2025-09-15",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.15112027789176552,
-      "date": "2025-09-16"
+      "cumulativeReturn": 0.5803533584125724,
+      "date": "2025-09-16",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.12561413432917878,
-      "date": "2025-09-17"
+      "cumulativeReturn": 0.6153703070437886,
+      "date": "2025-09-17",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.15054148565776537,
-      "date": "2025-09-18"
+      "cumulativeReturn": 0.6511435813314685,
+      "date": "2025-09-18",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.1602644009221712,
-      "date": "2025-09-19"
+      "cumulativeReturn": 0.6650969496634893,
+      "date": "2025-09-19",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.1602644009221712,
-      "date": "2025-09-22"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-09-22",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.1602644009221712,
-      "date": "2025-09-23"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-09-23",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.1602644009221712,
-      "date": "2025-09-24"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-09-24",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.1602644009221712,
-      "date": "2025-09-25"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-09-25",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.1602644009221712,
-      "date": "2025-09-26"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-09-26",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.1602644009221712,
-      "date": "2025-09-29"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-09-29",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.15157958118929016,
-      "date": "2025-09-30"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-09-30",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.15157958118929016,
-      "date": "2025-10-01"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-10-01",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.15157958118929016,
-      "date": "2025-10-02"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-10-02",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.15728220970322693,
-      "date": "2025-10-03"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-10-03",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.1939700732081846,
-      "date": "2025-10-06"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-10-06",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.1939700732081846,
-      "date": "2025-10-07"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-10-07",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.14712054743695657,
-      "date": "2025-10-08"
+      "cumulativeReturn": 0.6937248991456966,
+      "date": "2025-10-08",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.19368023212222152,
-      "date": "2025-10-09"
+      "cumulativeReturn": 0.7624703308477125,
+      "date": "2025-10-09",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.15874055957709254,
-      "date": "2025-10-10"
+      "cumulativeReturn": 0.7108818613621768,
+      "date": "2025-10-10",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.1422993424793293,
-      "date": "2025-10-13"
+      "cumulativeReturn": 0.6866063840961121,
+      "date": "2025-10-13",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.1422993424793293,
-      "date": "2025-10-14"
+      "cumulativeReturn": 0.6910744245082321,
+      "date": "2025-10-14",
+      "position": 0
     },
     {
-      "cumulativeReturn": 0.16306141669732543,
-      "date": "2025-10-15"
+      "cumulativeReturn": 0.6910744245082321,
+      "date": "2025-10-15",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.2150359203487906,
-      "date": "2025-10-16"
+      "cumulativeReturn": 0.766644598696528,
+      "date": "2025-10-16",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.1905348238013702,
-      "date": "2025-10-17"
+      "cumulativeReturn": 0.8022688375792908,
+      "date": "2025-10-17",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.1576193477044514,
-      "date": "2025-10-20"
+      "cumulativeReturn": 0.8520973143760857,
+      "date": "2025-10-20",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.1757548380332501,
-      "date": "2025-10-21"
+      "cumulativeReturn": 0.823081996863064,
+      "date": "2025-10-21",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.14249137344789764,
-      "date": "2025-10-22"
+      "cumulativeReturn": 0.8746590956571352,
+      "date": "2025-10-22",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.1542116063565373,
-      "date": "2025-10-23"
+      "cumulativeReturn": 0.8554279296842189,
+      "date": "2025-10-23",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.16789129705960626,
-      "date": "2025-10-24"
+      "cumulativeReturn": 0.8334374384604843,
+      "date": "2025-10-24",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.12596657019311097,
-      "date": "2025-10-27"
+      "cumulativeReturn": 0.8992538068397924,
+      "date": "2025-10-27",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.10287432506594074,
-      "date": "2025-10-28"
+      "cumulativeReturn": 0.938205260308552,
+      "date": "2025-10-28",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.09529137632328366,
-      "date": "2025-10-29"
+      "cumulativeReturn": 0.951531630147463,
+      "date": "2025-10-29",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.1100258741937663,
-      "date": "2025-10-30"
+      "cumulativeReturn": 0.9252784894123349,
+      "date": "2025-10-30",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.10822746941620487,
-      "date": "2025-10-31"
+      "cumulativeReturn": 0.9283977230392182,
+      "date": "2025-10-31",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.11527950656969899,
-      "date": "2025-11-03"
+      "cumulativeReturn": 0.9161266570668598,
+      "date": "2025-11-03",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.06204998091681069,
-      "date": "2025-11-04"
+      "cumulativeReturn": 1.0075786316128919,
+      "date": "2025-11-04",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.06204998091681069,
-      "date": "2025-11-05"
+      "cumulativeReturn": 0.9981950762066527,
+      "date": "2025-11-05",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.06204998091681069,
-      "date": "2025-11-06"
+      "cumulativeReturn": 0.9821266969912323,
+      "date": "2025-11-06",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.06204998091681069,
-      "date": "2025-11-07"
+      "cumulativeReturn": 0.9556373323525502,
+      "date": "2025-11-07",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.06204998091681069,
-      "date": "2025-11-10"
+      "cumulativeReturn": 0.8985977373239133,
+      "date": "2025-11-10",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.06204998091681069,
-      "date": "2025-11-11"
+      "cumulativeReturn": 0.9170631171694557,
+      "date": "2025-11-11",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0418373043443816,
-      "date": "2025-11-12"
+      "cumulativeReturn": 0.8805780388280118,
+      "date": "2025-11-12",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.07834221423238574,
-      "date": "2025-11-13"
+      "cumulativeReturn": 0.9464715632377343,
+      "date": "2025-11-13",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.0659461199145761,
-      "date": "2025-11-14"
+      "cumulativeReturn": 0.9240958788155071,
+      "date": "2025-11-14",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.04830542856680786,
-      "date": "2025-11-17"
+      "cumulativeReturn": 0.9559383714964855,
+      "date": "2025-11-17",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.03367446054658285,
-      "date": "2025-11-18"
+      "cumulativeReturn": 0.9832369726322445,
+      "date": "2025-11-18",
+      "position": 1
     },
     {
-      "cumulativeReturn": -0.004067057514134387,
-      "date": "2025-11-19"
+      "cumulativeReturn": 1.0556489136041662,
+      "date": "2025-11-19",
+      "position": 1
     },
     {
-      "cumulativeReturn": -0.0013013689916101523,
-      "date": "2025-11-20"
+      "cumulativeReturn": 1.0499404121939167,
+      "date": "2025-11-20",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.002458859613660991,
-      "date": "2025-11-21"
+      "cumulativeReturn": 1.0422221232750162,
+      "date": "2025-11-21",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.013279786468758603,
-      "date": "2025-11-24"
+      "cumulativeReturn": 1.0201775914661622,
+      "date": "2025-11-24",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.013279786468758603,
-      "date": "2025-11-25"
+      "cumulativeReturn": 1.0294922058646976,
+      "date": "2025-11-25",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.03188991951464093,
-      "date": "2025-11-26"
+      "cumulativeReturn": 0.9922180783521499,
+      "date": "2025-11-26",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04893679199837009,
-      "date": "2025-11-27"
+      "cumulativeReturn": 1.0251296194954365,
+      "date": "2025-11-27",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.02889657185369532,
-      "date": "2025-11-28"
+      "cumulativeReturn": 1.0638202667353638,
+      "date": "2025-11-28",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.04349983588861228,
-      "date": "2025-12-01"
+      "cumulativeReturn": 1.0345281949176393,
+      "date": "2025-12-01",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.02116103541537595,
-      "date": "2025-12-02"
+      "cumulativeReturn": 1.0780825088143309,
+      "date": "2025-12-02",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.01635985948837071,
-      "date": "2025-12-03"
+      "cumulativeReturn": 1.0683120227013432,
+      "date": "2025-12-03",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.01635985948837071,
-      "date": "2025-12-04"
+      "cumulativeReturn": 1.0347377398445246,
+      "date": "2025-12-04",
+      "position": 0
     },
     {
-      "cumulativeReturn": -0.009838492837585866,
-      "date": "2025-12-05"
+      "cumulativeReturn": 1.0347377398445246,
+      "date": "2025-12-05",
+      "position": 1
     },
     {
-      "cumulativeReturn": -0.003057920059561736,
-      "date": "2025-12-08"
+      "cumulativeReturn": 1.0486715145160388,
+      "date": "2025-12-08",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.019458034625283727,
-      "date": "2025-12-09"
+      "cumulativeReturn": 1.0949407972688872,
+      "date": "2025-12-09",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.01906551016017377,
-      "date": "2025-12-10"
+      "cumulativeReturn": 1.0957474175396147,
+      "date": "2025-12-10",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.01906551016017377,
-      "date": "2025-12-11"
+      "cumulativeReturn": 1.164859518414454,
+      "date": "2025-12-11",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.01906551016017377,
-      "date": "2025-12-12"
+      "cumulativeReturn": 1.1741671403289762,
+      "date": "2025-12-12",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.04762543519924978,
-      "date": "2025-12-15"
+      "cumulativeReturn": 1.1132347960084839,
+      "date": "2025-12-15",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.04762543519924978,
-      "date": "2025-12-16"
+      "cumulativeReturn": 1.1725413113555856,
+      "date": "2025-12-16",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.04762543519924978,
-      "date": "2025-12-17"
+      "cumulativeReturn": 1.259228541112071,
+      "date": "2025-12-17",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.04762543519924978,
-      "date": "2025-12-18"
+      "cumulativeReturn": 1.3980203328937133,
+      "date": "2025-12-18",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.04762543519924978,
-      "date": "2025-12-19"
+      "cumulativeReturn": 1.4235143761454414,
+      "date": "2025-12-19",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.04762543519924978,
-      "date": "2025-12-22"
+      "cumulativeReturn": 1.3293676242370327,
+      "date": "2025-12-22",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.04762543519924978,
-      "date": "2025-12-23"
+      "cumulativeReturn": 1.3545961719532538,
+      "date": "2025-12-23",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.04762543519924978,
-      "date": "2025-12-24"
+      "cumulativeReturn": 1.4103480524518575,
+      "date": "2025-12-24",
+      "position": 1
     },
     {
-      "cumulativeReturn": 0.011936539078009956,
-      "date": "2025-12-25"
+      "cumulativeReturn": 1.4924600920890265,
+      "date": "2025-12-25",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.029439346676171985,
-      "date": "2025-12-26"
+      "cumulativeReturn": 1.5355705518394758,
+      "date": "2025-12-26",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.05533560353213729,
-      "date": "2025-12-29"
+      "cumulativeReturn": 1.5993545780658525,
+      "date": "2025-12-29",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.06376625764202548,
-      "date": "2025-12-30"
+      "cumulativeReturn": 1.620119782312996,
+      "date": "2025-12-30",
+      "position": -1
     },
     {
-      "cumulativeReturn": 0.05425080719844044,
-      "date": "2025-12-31"
+      "cumulativeReturn": 1.596682659951059,
+      "date": "2025-12-31",
+      "position": -1
     }
   ],
   "priceSeries": [
@@ -2351,2634 +2610,2874 @@
       "priceB": 56.786529481401196
     }
   ],
-  "rollingWindow": 60,
   "spreadSeries": [
     {
       "date": "2025-01-02",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 18.47349007186611
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.10219663179177019
     },
     {
       "date": "2025-01-03",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 19.608359872982078
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.0326731693241982
     },
     {
       "date": "2025-01-06",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 19.23668766849127
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.6610009648333914
     },
     {
       "date": "2025-01-07",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 18.748768203590174
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.1730814999322945
     },
     {
       "date": "2025-01-08",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 16.886077661990612
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.6896090416672678
     },
     {
       "date": "2025-01-09",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 19.207453290517805
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.6317665868599249
     },
     {
       "date": "2025-01-10",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 17.431517766662893
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.1441689369949586
     },
     {
       "date": "2025-01-13",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 20.053443396452593
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.4777566927947134
     },
     {
       "date": "2025-01-14",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 16.548381859801935
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.0273048438559442
     },
     {
       "date": "2025-01-15",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 18.240109557856584
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.3355771458012953
     },
     {
       "date": "2025-01-16",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 18.426772602990212
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.14891410066766753
     },
     {
       "date": "2025-01-17",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 16.465663421936966
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.1100232817209132
     },
     {
       "date": "2025-01-20",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 20.988431531401858
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.4127448277439782
     },
     {
       "date": "2025-01-21",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 20.612880875998485
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.0371941723406053
     },
     {
       "date": "2025-01-22",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 17.756159644652058
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.8195270590058215
     },
     {
       "date": "2025-01-23",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 19.580967821541833
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.0052811178839818
     },
     {
       "date": "2025-01-24",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 19.015893294911393
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.4402065912535136
     },
     {
       "date": "2025-01-27",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 14.578754721591963
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -3.9969319820659166
     },
     {
       "date": "2025-01-28",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 18.85803532429452
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.2823486206366681
     },
     {
       "date": "2025-01-29",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 18.412939289253274
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.16274741440460616
     },
     {
       "date": "2025-01-30",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 18.653093740531006
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.07740703687315431
     },
     {
       "date": "2025-01-31",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 16.933609241140488
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.6420774625173635
     },
     {
       "date": "2025-02-03",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 18.15032347474954
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.42536322890831
     },
     {
       "date": "2025-02-04",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 18.281836585438782
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.29385011821906915
     },
     {
       "date": "2025-02-05",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 20.308702083224887
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.7330153795670356
     },
     {
       "date": "2025-02-06",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 19.043592577297943
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.46790587364009184
     },
     {
       "date": "2025-02-07",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 18.573538978693477
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.002147724964373765
     },
     {
       "date": "2025-02-10",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 20.859761554834762
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.2840748511769107
     },
     {
       "date": "2025-02-11",
-      "entryLower": null,
-      "entryUpper": null,
-      "mean": null,
-      "spread": 17.76536895120691
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.810317752450942
     },
     {
       "date": "2025-02-12",
-      "entryLower": 17.11900326438677,
-      "entryUpper": 19.928373771656418,
-      "mean": 18.523688518021594,
-      "spread": 18.01004047474541
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.565646228912442
     },
     {
       "date": "2025-02-13",
-      "entryLower": 16.980846908877847,
-      "entryUpper": 19.898010414946693,
-      "mean": 18.43942866191227,
-      "spread": 15.911632978632582
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.6640537250252407
     },
     {
       "date": "2025-02-14",
-      "entryLower": 17.016030330139376,
-      "entryUpper": 20.01950308677902,
-      "mean": 18.5177667084592,
-      "spread": 20.94624615141393
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.370559447756108
     },
     {
       "date": "2025-02-17",
-      "entryLower": 17.06223069558348,
-      "entryUpper": 20.06687416428602,
-      "mean": 18.56455242993475,
-      "spread": 20.061695517152458
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.4860088134946068
     },
     {
       "date": "2025-02-18",
-      "entryLower": 17.107047512936575,
-      "entryUpper": 20.1066349510307,
-      "mean": 18.606841231983637,
-      "spread": 20.00237169959692
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.4266849959390697
     },
     {
       "date": "2025-02-19",
-      "entryLower": 17.148319265592104,
-      "entryUpper": 20.123228775433876,
-      "mean": 18.63577402051299,
-      "spread": 19.619488830510875
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.0438021268530235
     },
     {
       "date": "2025-02-20",
-      "entryLower": 17.174051584571952,
-      "entryUpper": 20.106671103766157,
-      "mean": 18.640361344169055,
-      "spread": 18.800917672131476
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.2252309684736531
     },
     {
       "date": "2025-02-21",
-      "entryLower": 17.202198266786997,
-      "entryUpper": 20.09568316173387,
-      "mean": 18.648940714260434,
-      "spread": 18.957798037549935
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.38211133389211227
     },
     {
       "date": "2025-02-24",
-      "entryLower": 17.209962432867627,
-      "entryUpper": 20.066992194351513,
-      "mean": 18.63847731360957,
-      "spread": 18.2513314895277
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.32435521413015067
     },
     {
       "date": "2025-02-25",
-      "entryLower": 17.220149364327302,
-      "entryUpper": 20.041052008696962,
-      "mean": 18.630600686512132,
-      "spread": 18.33128885680935
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.24439784684847154
     },
     {
       "date": "2025-02-26",
-      "entryLower": 17.240414821455605,
-      "entryUpper": 20.025047605652876,
-      "mean": 18.63273121355424,
-      "spread": 18.71582176819652
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.14013506453866853
     },
     {
       "date": "2025-02-27",
-      "entryLower": 17.268667871745627,
-      "entryUpper": 20.10635495660142,
-      "mean": 18.687511414173525,
-      "spread": 20.8787194389449
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.3030327352870756
     },
     {
       "date": "2025-02-28",
-      "entryLower": 17.299388400605565,
-      "entryUpper": 20.112322775475043,
-      "mean": 18.705855588040304,
-      "spread": 19.457966716578397
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.8822800129205746
     },
     {
       "date": "2025-03-03",
-      "entryLower": 17.312737531963805,
-      "entryUpper": 20.092324814668416,
-      "mean": 18.70253117331611,
-      "spread": 18.562905754899845
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.012780948757978194
     },
     {
       "date": "2025-03-04",
-      "entryLower": 17.30131618941658,
-      "entryUpper": 20.062188759950633,
-      "mean": 18.681752474683606,
-      "spread": 17.78826843348594
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.7874182701719121
     },
     {
       "date": "2025-03-05",
-      "entryLower": 17.286950253677727,
-      "entryUpper": 20.032338733148453,
-      "mean": 18.65964449341309,
-      "spread": 17.686893317510425
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.8887933861474266
     },
     {
       "date": "2025-03-06",
-      "entryLower": 17.30952713753837,
-      "entryUpper": 20.112876785536887,
-      "mean": 18.71120196153763,
-      "spread": 21.031288027141898
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.455601323484075
     },
     {
       "date": "2025-03-07",
-      "entryLower": 17.335777429740272,
-      "entryUpper": 20.11558862366064,
-      "mean": 18.725683026700455,
-      "spread": 19.391812024190415
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.816125320532592
     },
     {
       "date": "2025-03-10",
-      "entryLower": 17.350899493036323,
-      "entryUpper": 20.10098154562349,
-      "mean": 18.725940519329907,
-      "spread": 18.738042672914133
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.16235596925628215
     },
     {
       "date": "2025-03-11",
-      "entryLower": 17.35054938520137,
-      "entryUpper": 20.07711060826476,
-      "mean": 18.713829996733065,
-      "spread": 18.132524912084648
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.44316179157320335
     },
     {
       "date": "2025-03-12",
-      "entryLower": 17.307393556377946,
-      "entryUpper": 20.050592618113754,
-      "mean": 18.67899308724585,
-      "spread": 16.97198452237228
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.6037021812855698
     },
     {
       "date": "2025-03-13",
-      "entryLower": 17.31763905390725,
-      "entryUpper": 20.033684388964566,
-      "mean": 18.675661721435908,
-      "spread": 18.509093430938805
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.06659327271901816
     },
     {
       "date": "2025-03-14",
-      "entryLower": 17.343925125791074,
-      "entryUpper": 20.055348150655256,
-      "mean": 18.699636638223165,
-      "spread": 19.922357394373364
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.3466706907155128
     },
     {
       "date": "2025-03-17",
-      "entryLower": 17.34155304226195,
-      "entryUpper": 20.03286701978793,
-      "mean": 18.68721003102494,
-      "spread": 18.04102645671719
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.5346602469406605
     },
     {
       "date": "2025-03-18",
-      "entryLower": 17.345580022759098,
-      "entryUpper": 20.013703017118527,
-      "mean": 18.679641519938812,
-      "spread": 18.278510432374077
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.29717627128377444
     },
     {
       "date": "2025-03-19",
-      "entryLower": 17.34986993558894,
-      "entryUpper": 19.995256739549134,
-      "mean": 18.672563337569038,
-      "spread": 18.29034148960116
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.2853452140566901
     },
     {
       "date": "2025-03-20",
-      "entryLower": 17.36365584648255,
-      "entryUpper": 19.98501774361001,
-      "mean": 18.67433679504628,
-      "spread": 18.77187695629462
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.19619025263676804
     },
     {
       "date": "2025-03-21",
-      "entryLower": 17.293500949716524,
-      "entryUpper": 19.969912698216866,
-      "mean": 18.631706823966695,
-      "spread": 16.244428443509975
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.331258260147848
     },
     {
       "date": "2025-03-24",
-      "entryLower": 17.297791559363908,
-      "entryUpper": 19.952502941548566,
-      "mean": 18.625147250456237,
-      "spread": 18.251251560360032
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.3244351432978192
     },
     {
       "date": "2025-03-25",
-      "entryLower": 17.275973046094194,
-      "entryUpper": 19.929812685639774,
-      "mean": 18.602892865866984,
-      "spread": 17.312138559690283
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.2635481439675686
     },
     {
       "date": "2025-03-26",
-      "entryLower": 17.29827171142472,
-      "entryUpper": 19.950880010834258,
-      "mean": 18.62457586112949,
-      "spread": 19.903872581617605
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.3281858779597542
     },
     {
       "date": "2025-03-27",
-      "entryLower": 17.272466832003612,
-      "entryUpper": 19.942339031718216,
-      "mean": 18.607402931860914,
-      "spread": 17.44311431575136
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.132572387906464
     },
     {
       "date": "2025-03-28",
-      "entryLower": 17.2716894011618,
-      "entryUpper": 19.93786372381569,
-      "mean": 18.604776562488745,
-      "spread": 19.450777710652176
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.8750910069943529
     },
     {
       "date": "2025-03-31",
-      "entryLower": 17.269594830404237,
-      "entryUpper": 19.993931776547775,
-      "mean": 18.631763303476006,
-      "spread": 20.85589212772672
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.2802054240688676
     },
     {
       "date": "2025-04-01",
-      "entryLower": 17.25813268749687,
-      "entryUpper": 19.98519621613774,
-      "mean": 18.621664451817306,
-      "spread": 18.142837104068036
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.43284959958981517
     },
     {
       "date": "2025-04-02",
-      "entryLower": 17.285932260282692,
-      "entryUpper": 19.98530077313417,
-      "mean": 18.63561651670843,
-      "spread": 17.72320155545819
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.8524851481996336
     },
     {
       "date": "2025-04-03",
-      "entryLower": 17.28248005712089,
-      "entryUpper": 19.978622319941504,
-      "mean": 18.630551188531197,
-      "spread": 18.9035335998839
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.327846896226049
     },
     {
       "date": "2025-04-04",
-      "entryLower": 17.311227095011418,
-      "entryUpper": 19.988951657677255,
-      "mean": 18.650089376344337,
-      "spread": 18.603809035451093
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.02812233179326995
     },
     {
       "date": "2025-04-07",
-      "entryLower": 17.26073083172636,
-      "entryUpper": 19.941515058450133,
-      "mean": 18.601122945088246,
-      "spread": 17.115457521087052
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.4602291825707994
     },
     {
       "date": "2025-04-08",
-      "entryLower": 17.331115635267352,
-      "entryUpper": 19.962642671754487,
-      "mean": 18.64687915351092,
-      "spread": 19.293754365162613
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.7180676615047616
     },
     {
       "date": "2025-04-09",
-      "entryLower": 17.3340252524943,
-      "entryUpper": 20.07217354882642,
-      "mean": 18.70309940066036,
-      "spread": 21.613324386823194
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 3.037637683165343
     },
     {
       "date": "2025-04-10",
-      "entryLower": 17.329793029956612,
-      "entryUpper": 20.069781241720953,
-      "mean": 18.699787135838783,
-      "spread": 18.228036713695417
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.3476499899624059
     },
     {
       "date": "2025-04-11",
-      "entryLower": 17.39176342340272,
-      "entryUpper": 20.070209645805452,
-      "mean": 18.730986534604085,
-      "spread": 18.33762734785509
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.23805935580276127
     },
     {
       "date": "2025-04-14",
-      "entryLower": 17.343838800552934,
-      "entryUpper": 19.988305966915437,
-      "mean": 18.666072383734186,
-      "spread": 17.09358247920784
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.4821042244499836
     },
     {
       "date": "2025-04-15",
-      "entryLower": 17.34237904250185,
-      "entryUpper": 19.940019657980134,
-      "mean": 18.641199350240992,
-      "spread": 19.12049886640699
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.5448121627491389
     },
     {
       "date": "2025-04-16",
-      "entryLower": 17.308735622589744,
-      "entryUpper": 19.941041149814616,
-      "mean": 18.62488838620218,
-      "spread": 16.777501802322973
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.7981849013348494
     },
     {
       "date": "2025-04-17",
-      "entryLower": 17.254469277710115,
-      "entryUpper": 19.908472930730852,
-      "mean": 18.581471104220483,
-      "spread": 16.975930902640158
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.599755801017693
     },
     {
       "date": "2025-04-18",
-      "entryLower": 17.257139630862927,
-      "entryUpper": 19.95609134863958,
-      "mean": 18.606615489751253,
-      "spread": 20.524556426757556
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.9488697230997047
     },
     {
       "date": "2025-04-21",
-      "entryLower": 17.39726140923346,
-      "entryUpper": 19.906169481086526,
-      "mean": 18.651715445159994,
-      "spread": 17.284752046116523
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.290934657541328
     },
     {
       "date": "2025-04-22",
-      "entryLower": 17.40386816780599,
-      "entryUpper": 19.9455824559181,
-      "mean": 18.674725311862044,
-      "spread": 20.238627326417458
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.6629406227596064
     },
     {
       "date": "2025-04-23",
-      "entryLower": 17.414118225847226,
-      "entryUpper": 20.017414577528264,
-      "mean": 18.715766401687745,
-      "spread": 20.875404678795263
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.299717975137412
     },
     {
       "date": "2025-04-24",
-      "entryLower": 17.41944861035327,
-      "entryUpper": 20.023739556059425,
-      "mean": 18.721594083206348,
-      "spread": 19.002754631647434
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.42706792798961146
     },
     {
       "date": "2025-04-25",
-      "entryLower": 17.47950623282654,
-      "entryUpper": 20.04734971042244,
-      "mean": 18.76342797162449,
-      "spread": 19.44364254622903
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.867955842571206
     },
     {
       "date": "2025-04-28",
-      "entryLower": 17.49012228864925,
-      "entryUpper": 20.148925233229303,
-      "mean": 18.819523760939276,
-      "spread": 21.51607083363666
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.94038412997881
     },
     {
       "date": "2025-04-29",
-      "entryLower": 17.49116055403458,
-      "entryUpper": 20.149375994502407,
-      "mean": 18.820268274268493,
-      "spread": 18.32650738519183
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.24917931846599117
     },
     {
       "date": "2025-04-30",
-      "entryLower": 17.455778699805915,
-      "entryUpper": 20.099159943130903,
-      "mean": 18.77746932146841,
-      "spread": 17.740764915219586
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.8349217884382654
     },
     {
       "date": "2025-05-01",
-      "entryLower": 17.387241184242875,
-      "entryUpper": 20.08715249625409,
-      "mean": 18.737196840248483,
-      "spread": 16.627243704102682
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.9484429995551693
     },
     {
       "date": "2025-05-02",
-      "entryLower": 17.389490885623786,
-      "entryUpper": 20.0890810372875,
-      "mean": 18.739285961455643,
-      "spread": 18.69888625112287
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.12319954746502049
     },
     {
       "date": "2025-05-05",
-      "entryLower": 17.38968911749078,
-      "entryUpper": 20.088211334024987,
-      "mean": 18.738950225757883,
-      "spread": 20.839617412969034
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.2639307093111825
     },
     {
       "date": "2025-05-06",
-      "entryLower": 17.423478387329688,
-      "entryUpper": 20.130641559867342,
-      "mean": 18.777059973598515,
-      "spread": 20.05195382164507
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.47626711798722
     },
     {
       "date": "2025-05-07",
-      "entryLower": 17.398889435987982,
-      "entryUpper": 20.12885961519615,
-      "mean": 18.763874525592065,
-      "spread": 17.21891359435844
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.3567731092994109
     },
     {
       "date": "2025-05-08",
-      "entryLower": 17.461657346550822,
-      "entryUpper": 20.11397129447672,
-      "mean": 18.78781432051377,
-      "spread": 17.348020673934883
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.2276660297229682
     },
     {
       "date": "2025-05-09",
-      "entryLower": 17.435759258991553,
-      "entryUpper": 20.037004899531766,
-      "mean": 18.73638207926166,
-      "spread": 17.860311676287154
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.7153750273706976
     },
     {
       "date": "2025-05-12",
-      "entryLower": 17.429830769347628,
-      "entryUpper": 20.00913441221726,
-      "mean": 18.719482590782444,
-      "spread": 19.04772620839975
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.4720395047419004
     },
     {
       "date": "2025-05-13",
-      "entryLower": 17.411347291860984,
-      "entryUpper": 19.970680975933618,
-      "mean": 18.6910141338973,
-      "spread": 18.294264286488442
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.2814224171694093
     },
     {
       "date": "2025-05-14",
-      "entryLower": 17.405085293790094,
-      "entryUpper": 19.953549698606693,
-      "mean": 18.679317496198394,
-      "spread": 18.917690568576234
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.3420038649183823
     },
     {
       "date": "2025-05-15",
-      "entryLower": 17.408211633964015,
-      "entryUpper": 19.958119877368794,
-      "mean": 18.683165755666405,
-      "spread": 19.031813240212074
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.45612653655425106
     },
     {
       "date": "2025-05-16",
-      "entryLower": 17.39379304971576,
-      "entryUpper": 19.94612306766318,
-      "mean": 18.66995805868947,
-      "spread": 18.165336218933987
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.41035048472386393
     },
     {
       "date": "2025-05-19",
-      "entryLower": 17.399749503029714,
-      "entryUpper": 19.949940908479274,
-      "mean": 18.674845205754494,
-      "spread": 18.544560313429145
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.03112639022870667
     },
     {
       "date": "2025-05-20",
-      "entryLower": 17.410177947494766,
-      "entryUpper": 19.95961499854893,
-      "mean": 18.684896473021848,
-      "spread": 18.934364892850397
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.35867818919254546
     },
     {
       "date": "2025-05-21",
-      "entryLower": 17.40695101400864,
-      "entryUpper": 19.956682517460003,
-      "mean": 18.68181676573432,
-      "spread": 18.531039330945163
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.04464737271268859
     },
     {
       "date": "2025-05-22",
-      "entryLower": 17.411587386267783,
-      "entryUpper": 19.903011341085275,
-      "mean": 18.65729936367653,
-      "spread": 19.407675315477064
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.8319886118192414
     },
     {
       "date": "2025-05-23",
-      "entryLower": 17.397428405008288,
-      "entryUpper": 19.98359303207435,
-      "mean": 18.69051071854132,
-      "spread": 21.450648008466032
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.8749613048081812
     },
     {
       "date": "2025-05-26",
-      "entryLower": 17.40925546188325,
-      "entryUpper": 20.00464267100784,
-      "mean": 18.706949066445546,
-      "spread": 19.549206629153474
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.9735199254956228
     },
     {
       "date": "2025-05-27",
-      "entryLower": 17.43043395537322,
-      "entryUpper": 20.01458689145097,
-      "mean": 18.722510423412096,
-      "spread": 18.721949851478882
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.14626314782105965
     },
     {
       "date": "2025-05-28",
-      "entryLower": 17.369034548614536,
-      "entryUpper": 20.024646256574286,
-      "mean": 18.69684040259441,
-      "spread": 16.146692068449113
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.42899463520871
     },
     {
       "date": "2025-05-29",
-      "entryLower": 17.37280375468739,
-      "entryUpper": 19.961011678407267,
-      "mean": 18.66690771654733,
-      "spread": 19.235326864317102
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.6596401606592508
     },
     {
       "date": "2025-05-30",
-      "entryLower": 17.26305661167676,
-      "entryUpper": 19.94988346564447,
-      "mean": 18.606470038660614,
-      "spread": 15.76555135098738
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.8101353526704713
     },
     {
       "date": "2025-06-02",
-      "entryLower": 17.201068786680278,
-      "entryUpper": 19.939174276555672,
-      "mean": 18.570121531617975,
-      "spread": 16.557132250355806
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.0185544533020163
     },
     {
       "date": "2025-06-03",
-      "entryLower": 17.221130648414825,
-      "entryUpper": 19.978732509973266,
-      "mean": 18.599931579194045,
-      "spread": 19.921127766648823
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.345441062991
     },
     {
       "date": "2025-06-04",
-      "entryLower": 17.276257693657865,
-      "entryUpper": 20.014659201410307,
-      "mean": 18.645458447534086,
-      "spread": 19.703596622774825
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.1279099191169735
     },
     {
       "date": "2025-06-05",
-      "entryLower": 17.274621885201853,
-      "entryUpper": 20.01340721048281,
-      "mean": 18.644014547842332,
-      "spread": 18.422459449433546
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.15322725422427652
     },
     {
       "date": "2025-06-06",
-      "entryLower": 17.18270537340657,
-      "entryUpper": 19.977863787707577,
-      "mean": 18.580284580557073,
-      "spread": 16.098559357257983
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.47712734639984
     },
     {
       "date": "2025-06-09",
-      "entryLower": 17.184070678290524,
-      "entryUpper": 19.97849008047453,
-      "mean": 18.581280379382527,
-      "spread": 18.10077438624441
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.4749123174134411
     },
     {
       "date": "2025-06-10",
-      "entryLower": 17.168810710247868,
-      "entryUpper": 19.972646234721914,
-      "mean": 18.57072847248489,
-      "spread": 17.645396018515697
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.9302906851421255
     },
     {
       "date": "2025-06-11",
-      "entryLower": 17.18488748204955,
-      "entryUpper": 20.00017617091402,
-      "mean": 18.592531826481785,
-      "spread": 19.598542729414987
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.0228560257571644
     },
     {
       "date": "2025-06-12",
-      "entryLower": 17.171181557198754,
-      "entryUpper": 20.12215796519528,
-      "mean": 18.646669761197018,
-      "spread": 22.020153039208452
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 3.4444663355506293
     },
     {
       "date": "2025-06-13",
-      "entryLower": 17.250459219065178,
-      "entryUpper": 20.134265023687306,
-      "mean": 18.69236212137624,
-      "spread": 18.985970054263618
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.4102833506057664
     },
     {
       "date": "2025-06-16",
-      "entryLower": 17.231358239053673,
-      "entryUpper": 20.128938326046377,
-      "mean": 18.680148282550025,
-      "spread": 17.518421230787084
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.0572654728707391
     },
     {
       "date": "2025-06-17",
-      "entryLower": 17.217827397558654,
-      "entryUpper": 20.129530566297408,
-      "mean": 18.67367898192803,
-      "spread": 16.923980522370556
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.6517061812872669
     },
     {
       "date": "2025-06-18",
-      "entryLower": 17.204653633928693,
-      "entryUpper": 20.09845133936976,
-      "mean": 18.651552486649226,
-      "spread": 18.57628286488952
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.0005961612316696119
     },
     {
       "date": "2025-06-19",
-      "entryLower": 17.22881431432856,
-      "entryUpper": 20.106047162071015,
-      "mean": 18.667430738199787,
-      "spread": 18.3958094087846
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.17987729487322213
     },
     {
       "date": "2025-06-20",
-      "entryLower": 17.174283657970857,
-      "entryUpper": 20.077435839031867,
-      "mean": 18.625859748501362,
-      "spread": 16.956518328746853
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.61916837491097
     },
     {
       "date": "2025-06-23",
-      "entryLower": 17.170158751903532,
-      "entryUpper": 20.01439610061089,
-      "mean": 18.592277426257212,
-      "spread": 18.84095279307752
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.265266089419697
     },
     {
       "date": "2025-06-24",
-      "entryLower": 17.136932798444963,
-      "entryUpper": 20.009084079081976,
-      "mean": 18.57300843876347,
-      "spread": 16.98669785444372
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.588988849214104
     },
     {
       "date": "2025-06-25",
-      "entryLower": 17.16703607426975,
-      "entryUpper": 20.06697198308073,
-      "mean": 18.61700402867524,
-      "spread": 20.362936950164425
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.787250246506602
     },
     {
       "date": "2025-06-26",
-      "entryLower": 17.174549391459763,
-      "entryUpper": 20.10549000755656,
-      "mean": 18.640019699508162,
-      "spread": 20.28447384985907
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.7087871462012458
     },
     {
       "date": "2025-06-27",
-      "entryLower": 17.187146159635873,
-      "entryUpper": 20.15099101894655,
-      "mean": 18.66906858929121,
-      "spread": 20.34674242243409
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.7710557187762674
     },
     {
       "date": "2025-06-30",
-      "entryLower": 17.213743591911665,
-      "entryUpper": 20.15455196494389,
-      "mean": 18.68414777842778,
-      "spread": 18.020208869281277
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.5554778343765463
     },
     {
       "date": "2025-07-01",
-      "entryLower": 17.21558143006234,
-      "entryUpper": 20.16000212800194,
-      "mean": 18.68779177903214,
-      "spread": 19.512394401424217
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.9367076977664226
     },
     {
       "date": "2025-07-02",
-      "entryLower": 17.215318869821104,
-      "entryUpper": 20.05787849340132,
-      "mean": 18.63659868161121,
-      "spread": 18.54173854156747
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.03394816209035412
     },
     {
       "date": "2025-07-03",
-      "entryLower": 17.214097369689867,
-      "entryUpper": 20.057237884520454,
-      "mean": 18.63566762710516,
-      "spread": 18.172173443332383
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.40351326032541124
     },
     {
       "date": "2025-07-04",
-      "entryLower": 17.21196377707719,
-      "entryUpper": 20.055955584780097,
-      "mean": 18.633959680928644,
-      "spread": 18.23515057726391
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.3405361263939142
     },
     {
       "date": "2025-07-07",
-      "entryLower": 17.201451846001977,
-      "entryUpper": 20.05691119871692,
-      "mean": 18.62918152235945,
-      "spread": 16.806892965056363
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.7687937386014312
     },
     {
       "date": "2025-07-08",
-      "entryLower": 17.137798065404958,
-      "entryUpper": 20.037018181578226,
-      "mean": 18.587408123491592,
-      "spread": 16.614094934335554
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.9615917693222684
     },
     {
       "date": "2025-07-09",
-      "entryLower": 17.199937854699115,
-      "entryUpper": 20.07964525881242,
-      "mean": 18.639791556755767,
-      "spread": 19.920507798173333
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.3448210945155097
     },
     {
       "date": "2025-07-10",
-      "entryLower": 17.240643842072338,
-      "entryUpper": 20.087642224385547,
-      "mean": 18.664143033228942,
-      "spread": 18.437019491030867
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.13866721262695592
     },
     {
       "date": "2025-07-11",
-      "entryLower": 17.23606552479189,
-      "entryUpper": 20.042845507175173,
-      "mean": 18.63945551598353,
-      "spread": 19.043305392032806
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.46761868837498355
     },
     {
       "date": "2025-07-14",
-      "entryLower": 17.281865750438268,
-      "entryUpper": 20.094661683123842,
-      "mean": 18.688263716781055,
-      "spread": 20.213244093967887
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.6375573903100644
     },
     {
       "date": "2025-07-15",
-      "entryLower": 17.191435235133373,
-      "entryUpper": 20.048945094186198,
-      "mean": 18.620190164659785,
-      "spread": 16.15421419914128
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.4214725045165153
     },
     {
       "date": "2025-07-16",
-      "entryLower": 17.161467843165656,
-      "entryUpper": 19.968964803383496,
-      "mean": 18.565216323274576,
-      "spread": 17.576974195682823
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.9987125079750001
     },
     {
       "date": "2025-07-17",
-      "entryLower": 17.161282170137973,
-      "entryUpper": 19.96861133735625,
-      "mean": 18.564946753747112,
-      "spread": 18.986580459999516
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.41089375634172143
     },
     {
       "date": "2025-07-18",
-      "entryLower": 17.160412791867387,
-      "entryUpper": 19.965225296733628,
-      "mean": 18.562819044300507,
-      "spread": 19.315979979432683
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.7402932757748601
     },
     {
       "date": "2025-07-21",
-      "entryLower": 17.158674846069488,
-      "entryUpper": 19.855576611097064,
-      "mean": 18.507125728583276,
-      "spread": 18.174471890602746
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.4012148130550486
     },
     {
       "date": "2025-07-22",
-      "entryLower": 17.17224909824326,
-      "entryUpper": 19.90690991284892,
-      "mean": 18.53957950554609,
-      "spread": 20.273734002960737
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.6980472993029423
     },
     {
       "date": "2025-07-23",
-      "entryLower": 17.19676247900306,
-      "entryUpper": 19.926587740121594,
-      "mean": 18.561675109562326,
-      "spread": 19.066501156193908
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.49081445253608535
     },
     {
       "date": "2025-07-24",
-      "entryLower": 17.21000730187879,
-      "entryUpper": 19.924763785254306,
-      "mean": 18.567385543566548,
-      "spread": 16.969869744355805
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.6058169593020182
     },
     {
       "date": "2025-07-25",
-      "entryLower": 17.179294748133607,
-      "entryUpper": 19.911252338687937,
-      "mean": 18.545273543410772,
-      "spread": 17.37216624177651
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.2035204618813111
     },
     {
       "date": "2025-07-28",
-      "entryLower": 17.185118519681637,
-      "entryUpper": 19.875861546780456,
-      "mean": 18.530490033231047,
-      "spread": 19.952606802185215
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.3769200985273926
     },
     {
       "date": "2025-07-29",
-      "entryLower": 17.184321654277824,
-      "entryUpper": 19.855990228046622,
-      "mean": 18.520155941162223,
-      "spread": 19.431908297515804
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.8562215938580096
     },
     {
       "date": "2025-07-30",
-      "entryLower": 17.13121376722962,
-      "entryUpper": 19.865895271837896,
-      "mean": 18.49855451953376,
-      "spread": 15.92282829665072
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.652858407007102
     },
     {
       "date": "2025-07-31",
-      "entryLower": 17.166031251480124,
-      "entryUpper": 19.944606905147207,
-      "mean": 18.555319078313666,
-      "spread": 20.753894200729064
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.1782074970712415
     },
     {
       "date": "2025-08-01",
-      "entryLower": 17.191809421016632,
-      "entryUpper": 19.978322723659364,
-      "mean": 18.585066072337998,
-      "spread": 19.6451313177472
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.0694446140893774
     },
     {
       "date": "2025-08-04",
-      "entryLower": 17.19343678508151,
-      "entryUpper": 20.033760366207495,
-      "mean": 18.613598575644502,
-      "spread": 20.759676406789822
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.1839897031320277
     },
     {
       "date": "2025-08-05",
-      "entryLower": 17.191344286764185,
-      "entryUpper": 20.03254092651354,
-      "mean": 18.611942606638863,
-      "spread": 18.194906146150117
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.38078055750770545
     },
     {
       "date": "2025-08-06",
-      "entryLower": 17.1816825788501,
-      "entryUpper": 20.022638618725267,
-      "mean": 18.602160598787684,
-      "spread": 18.330770097505564
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.24491660615225896
     },
     {
       "date": "2025-08-07",
-      "entryLower": 17.137588793338406,
-      "entryUpper": 20.0023804473681,
-      "mean": 18.569984620353253,
-      "spread": 17.101254534146364
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.4744321695114593
     },
     {
       "date": "2025-08-08",
-      "entryLower": 17.12224294445794,
-      "entryUpper": 20.164230306812673,
-      "mean": 18.643236625635307,
-      "spread": 22.560456535857156
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 3.9847698321993335
     },
     {
       "date": "2025-08-11",
-      "entryLower": 17.122228179380915,
-      "entryUpper": 20.16421737652379,
-      "mean": 18.643222777952353,
-      "spread": 18.54372945245177
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.03195725120605175
     },
     {
       "date": "2025-08-12",
-      "entryLower": 17.125558189918628,
-      "entryUpper": 20.234371256062076,
-      "mean": 18.679964722990352,
-      "spread": 21.13888159513047
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.563194891472648
     },
     {
       "date": "2025-08-13",
-      "entryLower": 17.11009149529351,
-      "entryUpper": 20.226451711063348,
-      "mean": 18.66827160317843,
-      "spread": 17.829452142229798
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.7462345614280252
     },
     {
       "date": "2025-08-14",
-      "entryLower": 17.106306517638625,
-      "entryUpper": 20.21826648397015,
-      "mean": 18.662286500804388,
-      "spread": 19.048569173034622
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.472882469376799
     },
     {
       "date": "2025-08-15",
-      "entryLower": 17.0356654121142,
-      "entryUpper": 20.117840642269186,
-      "mean": 18.576753027191693,
-      "spread": 16.31863959170434
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.2570471119534545
     },
     {
       "date": "2025-08-18",
-      "entryLower": 17.018029839478963,
-      "entryUpper": 20.090921676067424,
-      "mean": 18.554475757773194,
-      "spread": 18.212570464043267
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.3631162396145271
     },
     {
       "date": "2025-08-19",
-      "entryLower": 17.02806757296423,
-      "entryUpper": 20.132222977421716,
-      "mean": 18.580145275192972,
-      "spread": 20.262120896665664
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.6864341930078695
     },
     {
       "date": "2025-08-20",
-      "entryLower": 17.059278528103462,
-      "entryUpper": 20.127631960914258,
-      "mean": 18.59345524450886,
-      "spread": 16.94529022740241
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.630396476255413
     },
     {
       "date": "2025-08-21",
-      "entryLower": 17.06312663833141,
-      "entryUpper": 20.16277736368138,
-      "mean": 18.612952001006395,
-      "spread": 20.405132254169274
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.8294455505114797
     },
     {
       "date": "2025-08-22",
-      "entryLower": 17.165892650657714,
-      "entryUpper": 20.179094190172496,
-      "mean": 18.672493420415105,
-      "spread": 19.338036515509998
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.7623498118522036
     },
     {
       "date": "2025-08-25",
-      "entryLower": 17.192217047264112,
-      "entryUpper": 20.176758831795215,
-      "mean": 18.684487939529664,
-      "spread": 17.276803397229372
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.2988833064284222
     },
     {
       "date": "2025-08-26",
-      "entryLower": 17.16853673207364,
-      "entryUpper": 20.139152318878466,
-      "mean": 18.653844525476053,
-      "spread": 18.082522923432236
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.4931637802255864
     },
     {
       "date": "2025-08-27",
-      "entryLower": 17.14760306161387,
-      "entryUpper": 20.108122566289694,
-      "mean": 18.627862813951783,
-      "spread": 18.144693931318614
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.4309927723391809
     },
     {
       "date": "2025-08-28",
-      "entryLower": 17.153431032182098,
-      "entryUpper": 20.113655234198063,
-      "mean": 18.63354313319008,
-      "spread": 18.763278603731322
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.187591900073528
     },
     {
       "date": "2025-08-29",
-      "entryLower": 17.22121606886382,
-      "entryUpper": 20.110396519394097,
-      "mean": 18.66580629412896,
-      "spread": 18.034349013590628
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.5413376900671665
     },
     {
       "date": "2025-09-01",
-      "entryLower": 17.20838537098469,
-      "entryUpper": 20.106850122479567,
-      "mean": 18.65761774673213,
-      "spread": 17.6094615424347
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.9662251612231216
     },
     {
       "date": "2025-09-02",
-      "entryLower": 17.226386119926428,
-      "entryUpper": 20.113591120504058,
-      "mean": 18.669988620215243,
-      "spread": 18.387648427502654
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.18803827615514024
     },
     {
       "date": "2025-09-03",
-      "entryLower": 17.183621500681713,
-      "entryUpper": 20.08074974489028,
-      "mean": 18.632185622785997,
-      "spread": 17.3303628836602
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.2453238199975942
     },
     {
       "date": "2025-09-04",
-      "entryLower": 17.153491769740235,
-      "entryUpper": 19.942113447096766,
-      "mean": 18.5478026084185,
-      "spread": 16.957172177158412
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.618514526499382
     },
     {
       "date": "2025-09-05",
-      "entryLower": 17.15093165565913,
-      "entryUpper": 19.937877884261837,
-      "mean": 18.544404769960483,
-      "spread": 18.782099746782762
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.206413043124968
     },
     {
       "date": "2025-09-08",
-      "entryLower": 17.18619237154745,
-      "entryUpper": 19.991060658332508,
-      "mean": 18.58862651493998,
-      "spread": 20.171725929556715
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.5960392258989202
     },
     {
       "date": "2025-09-09",
-      "entryLower": 17.17308077392335,
-      "entryUpper": 19.99288974768847,
-      "mean": 18.58298526080591,
-      "spread": 16.585505274326295
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.9901814293314999
     },
     {
       "date": "2025-09-10",
-      "entryLower": 17.177387319380735,
-      "entryUpper": 19.998117085330065,
-      "mean": 18.5877522023554,
-      "spread": 18.86229935785937
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.28661265420157633
     },
     {
       "date": "2025-09-11",
-      "entryLower": 17.166480579326652,
-      "entryUpper": 19.992430449219377,
-      "mean": 18.579455514273015,
-      "spread": 17.898008123841265
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.6776785798165292
     },
     {
       "date": "2025-09-12",
-      "entryLower": 17.18195685707693,
-      "entryUpper": 19.992375554739663,
-      "mean": 18.587166205908296,
-      "spread": 17.41915982686359
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.156526876794203
     },
     {
       "date": "2025-09-15",
-      "entryLower": 17.1897098439082,
-      "entryUpper": 20.027552755260825,
-      "mean": 18.608631299584513,
-      "spread": 20.12885841365079
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.5531717099929665
     },
     {
       "date": "2025-09-16",
-      "entryLower": 17.22253996524574,
-      "entryUpper": 20.031705968828273,
-      "mean": 18.627122967037007,
-      "spread": 18.0961979015932
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.4794888020645942
     },
     {
       "date": "2025-09-17",
-      "entryLower": 17.216376232648706,
-      "entryUpper": 20.0621969076969,
-      "mean": 18.639286570172803,
-      "spread": 21.092753138312077
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.517066434654282
     },
     {
       "date": "2025-09-18",
-      "entryLower": 17.185134938023953,
-      "entryUpper": 20.007602615463544,
-      "mean": 18.59636877674375,
-      "spread": 17.709406244115854
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.8662804595419402
     },
     {
       "date": "2025-09-19",
-      "entryLower": 17.184207502187217,
-      "entryUpper": 19.97781016936229,
-      "mean": 18.581008835774753,
-      "spread": 19.425145964294387
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.8494592606365927
     },
     {
       "date": "2025-09-22",
-      "entryLower": 17.194172361076912,
-      "entryUpper": 19.983980356562537,
-      "mean": 18.589076358819725,
-      "spread": 18.504260251979446
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.07142645167834871
     },
     {
       "date": "2025-09-23",
-      "entryLower": 17.1651282621002,
-      "entryUpper": 19.953169968467815,
-      "mean": 18.559149115284008,
-      "spread": 17.71675978928127
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.858926914376525
     },
     {
       "date": "2025-09-24",
-      "entryLower": 17.176730614849756,
-      "entryUpper": 19.980742221725034,
-      "mean": 18.578736418287395,
-      "spread": 19.716976721770777
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.1412900181129828
     },
     {
       "date": "2025-09-25",
-      "entryLower": 17.18541817036461,
-      "entryUpper": 19.987423882726073,
-      "mean": 18.58642102654534,
-      "spread": 18.633249938809314
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.05756323515151962
     },
     {
       "date": "2025-09-26",
-      "entryLower": 17.20346024367869,
-      "entryUpper": 20.01974445221446,
-      "mean": 18.611602347946576,
-      "spread": 19.746029861337945
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.1703431576801506
     },
     {
       "date": "2025-09-29",
-      "entryLower": 17.256106772316773,
-      "entryUpper": 20.0324236013242,
-      "mean": 18.644265186820487,
-      "spread": 18.76666329749108
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.19097659383328391
     },
     {
       "date": "2025-09-30",
-      "entryLower": 17.27929976866093,
-      "entryUpper": 20.0296407995564,
-      "mean": 18.654470284108665,
-      "spread": 17.226400771626118
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.3492859320316768
     },
     {
       "date": "2025-10-01",
-      "entryLower": 17.268689475240848,
-      "entryUpper": 19.998893100635186,
-      "mean": 18.633791287938017,
-      "spread": 18.67976802793413
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.1040813242763079
     },
     {
       "date": "2025-10-02",
-      "entryLower": 17.276197216163293,
-      "entryUpper": 20.006740806044473,
-      "mean": 18.641469011103883,
-      "spread": 18.897682880983183
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.3219961773253601
     },
     {
       "date": "2025-10-03",
-      "entryLower": 17.281530103417126,
-      "entryUpper": 20.041042651059257,
-      "mean": 18.66128637723819,
-      "spread": 20.232347360091353
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.6566606564335586
     },
     {
       "date": "2025-10-06",
-      "entryLower": 17.24206993453311,
-      "entryUpper": 19.988410446743,
-      "mean": 18.615240190638055,
-      "spread": 17.450472897959543
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.1252138056982801
     },
     {
       "date": "2025-10-07",
-      "entryLower": 17.32374215933992,
-      "entryUpper": 19.99307045165669,
-      "mean": 18.658406305498303,
-      "spread": 18.744181090756115
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.16849438709832043
     },
     {
       "date": "2025-10-08",
-      "entryLower": 17.27154198502246,
-      "entryUpper": 20.000192689291517,
-      "mean": 18.635867337156988,
-      "spread": 16.224636095204005
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.3510506084537894
     },
     {
       "date": "2025-10-09",
-      "entryLower": 17.27744521337122,
-      "entryUpper": 20.02028144676917,
-      "mean": 18.648863330070196,
-      "spread": 19.766340034791995
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.1906533311342002
     },
     {
       "date": "2025-10-10",
-      "entryLower": 17.231802567288163,
-      "entryUpper": 19.994756378038375,
-      "mean": 18.61327947266327,
-      "spread": 17.180948535016995
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.3947381686407994
     },
     {
       "date": "2025-10-13",
-      "entryLower": 17.160478814307215,
-      "entryUpper": 19.996853508925877,
-      "mean": 18.578666161616546,
-      "spread": 16.09767322779959
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.478013475858205
     },
     {
       "date": "2025-10-14",
-      "entryLower": 17.15138672278658,
-      "entryUpper": 19.952824248553288,
-      "mean": 18.552105485669934,
-      "spread": 18.680093446163852
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.1044067425060291
     },
     {
       "date": "2025-10-15",
-      "entryLower": 17.154938651846685,
-      "entryUpper": 19.99318815441113,
-      "mean": 18.574063403128907,
-      "spread": 20.38397620373243
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.8082895000746078
     },
     {
       "date": "2025-10-16",
-      "entryLower": 17.135093952144047,
-      "entryUpper": 19.99596028803966,
-      "mean": 18.565527120091854,
-      "spread": 16.457692762132382
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.117993941525441
     },
     {
       "date": "2025-10-17",
-      "entryLower": 17.127014632291427,
-      "entryUpper": 19.995687645050367,
-      "mean": 18.561351138670897,
-      "spread": 17.121607356519235
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.4540793471385882
     },
     {
       "date": "2025-10-20",
-      "entryLower": 17.09589362827368,
-      "entryUpper": 19.950286424029017,
-      "mean": 18.523090026151348,
-      "spread": 17.656940051012157
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.918746652645666
     },
     {
       "date": "2025-10-21",
-      "entryLower": 17.049534769525597,
-      "entryUpper": 19.91798497095917,
-      "mean": 18.483759870242384,
-      "spread": 17.072098942977817
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.5035877606800057
     },
     {
       "date": "2025-10-22",
-      "entryLower": 17.142417697564927,
-      "entryUpper": 19.938570924675286,
-      "mean": 18.540494311120106,
-      "spread": 19.326894749314476
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.7512080456566821
     },
     {
       "date": "2025-10-23",
-      "entryLower": 17.11444294891325,
-      "entryUpper": 19.860238376967473,
-      "mean": 18.487340662940362,
-      "spread": 17.564675309944306
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.0110113937135168
     },
     {
       "date": "2025-10-24",
-      "entryLower": 17.086361422908958,
-      "entryUpper": 19.822833819290146,
-      "mean": 18.454597621099552,
-      "spread": 17.68054880729855
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.8951378963592447
     },
     {
       "date": "2025-10-27",
-      "entryLower": 17.092257980190094,
-      "entryUpper": 19.779646346071655,
-      "mean": 18.435952163130874,
-      "spread": 19.640948928669104
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.0652622250112813
     },
     {
       "date": "2025-10-28",
-      "entryLower": 17.080522118943787,
-      "entryUpper": 19.774285106752604,
-      "mean": 18.427403612848195,
-      "spread": 17.681993129189436
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.8936935744683865
     },
     {
       "date": "2025-10-29",
-      "entryLower": 17.092772740075578,
-      "entryUpper": 19.799109594190117,
-      "mean": 18.445941167132847,
-      "spread": 19.443023354584568
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.8673366509267737
     },
     {
       "date": "2025-10-30",
-      "entryLower": 17.10095232386106,
-      "entryUpper": 19.799462320688924,
-      "mean": 18.45020732227499,
-      "spread": 17.35722384267507
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.2184628609827541
     },
     {
       "date": "2025-10-31",
-      "entryLower": 17.108218379868795,
-      "entryUpper": 19.606951242063275,
-      "mean": 18.357584810966035,
-      "spread": 17.003105857319696
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.5725808463380986
     },
     {
       "date": "2025-11-03",
-      "entryLower": 17.0332075941889,
-      "entryUpper": 19.599736253373393,
-      "mean": 18.316471923781148,
-      "spread": 16.076956221358728
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.4987304822990666
     },
     {
       "date": "2025-11-04",
-      "entryLower": 17.023013945703614,
-      "entryUpper": 19.624580179909128,
-      "mean": 18.32379706280637,
-      "spread": 21.578389936643845
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 3.002703232986022
     },
     {
       "date": "2025-11-05",
-      "entryLower": 17.033469242134245,
-      "entryUpper": 19.63180509848023,
-      "mean": 18.332637170307237,
-      "spread": 18.359858592281512
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.21582811137628255
     },
     {
       "date": "2025-11-06",
-      "entryLower": 17.03443249425752,
-      "entryUpper": 19.63588920742539,
-      "mean": 18.335160850841454,
-      "spread": 19.199990005087955
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.6243033014301602
     },
     {
       "date": "2025-11-07",
-      "entryLower": 17.101858741763557,
-      "entryUpper": 19.651344446551434,
-      "mean": 18.376601594157496,
-      "spread": 18.80508419066672
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.22939748700892437
     },
     {
       "date": "2025-11-10",
-      "entryLower": 17.113522981885463,
-      "entryUpper": 19.66964364992909,
-      "mean": 18.391583315907276,
-      "spread": 19.111473769030113
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.5357870653723182
     },
     {
       "date": "2025-11-11",
-      "entryLower": 17.113075802269762,
-      "entryUpper": 19.626044092877734,
-      "mean": 18.369559947573748,
-      "spread": 18.940718796654096
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.36503209299630157
     },
     {
       "date": "2025-11-12",
-      "entryLower": 17.13500149359492,
-      "entryUpper": 19.76265826526062,
-      "mean": 18.44882987942777,
-      "spread": 21.701486138643617
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 3.1257994349858222
     },
     {
       "date": "2025-11-13",
-      "entryLower": 17.101170667188562,
-      "entryUpper": 19.693629798369145,
-      "mean": 18.397400232778853,
-      "spread": 17.319353455234022
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.256333248423772
     },
     {
       "date": "2025-11-14",
-      "entryLower": 17.039634518225775,
-      "entryUpper": 19.662665239544395,
-      "mean": 18.351149878885085,
-      "spread": 16.563015281884162
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.012671421773632
     },
     {
       "date": "2025-11-17",
-      "entryLower": 17.04278435690353,
-      "entryUpper": 19.663028312924034,
-      "mean": 18.352906334913783,
-      "spread": 17.382190758951197
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.1934959447065978
     },
     {
       "date": "2025-11-18",
-      "entryLower": 17.010693044827416,
-      "entryUpper": 19.656259858227298,
-      "mean": 18.333476451527357,
-      "spread": 16.916729920246695
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.6589567834110994
     },
     {
       "date": "2025-11-19",
-      "entryLower": 17.024443838171422,
-      "entryUpper": 19.705028543548288,
-      "mean": 18.364736190859855,
-      "spread": 20.020278291268397
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.4445915876106312
     },
     {
       "date": "2025-11-20",
-      "entryLower": 17.028863597125547,
-      "entryUpper": 19.746052757208258,
-      "mean": 18.387458177166902,
-      "spread": 20.12659778215422
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.5509110784964264
     },
     {
       "date": "2025-11-21",
-      "entryLower": 17.01562686867288,
-      "entryUpper": 19.741198356730965,
-      "mean": 18.378412612701922,
-      "spread": 17.491615145691767
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.0840715579660127
     },
     {
       "date": "2025-11-24",
-      "entryLower": 16.99220181205223,
-      "entryUpper": 19.73928954072037,
-      "mean": 18.3657456763863,
-      "spread": 16.849445363497296
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.7262413401604988
     },
     {
       "date": "2025-11-25",
-      "entryLower": 16.992120014992658,
-      "entryUpper": 19.73920535285098,
-      "mean": 18.36566268392182,
-      "spread": 18.382668879634025
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.19301782402376944
     },
     {
       "date": "2025-11-26",
-      "entryLower": 17.019629834419973,
-      "entryUpper": 19.832261517823206,
-      "mean": 18.42594567612159,
-      "spread": 20.947342415646204
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.37165571198841
     },
     {
       "date": "2025-11-27",
-      "entryLower": 16.914341179648588,
-      "entryUpper": 19.862768844987023,
-      "mean": 18.388555012317806,
-      "spread": 14.713732348931728
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -3.8619543547260378
     },
     {
       "date": "2025-11-28",
-      "entryLower": 16.920691100039893,
-      "entryUpper": 19.88603391314869,
-      "mean": 18.40336250659429,
-      "spread": 19.67054940337158
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.094862699713815
     },
     {
       "date": "2025-12-01",
-      "entryLower": 16.884352762508755,
-      "entryUpper": 19.826389727029714,
-      "mean": 18.355371244769234,
-      "spread": 17.29225022005346
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.2834364836043335
     },
     {
       "date": "2025-12-02",
-      "entryLower": 16.94307501010862,
-      "entryUpper": 19.895980171924695,
-      "mean": 18.419527591016656,
-      "spread": 20.434886049171524
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.85919934551373
     },
     {
       "date": "2025-12-03",
-      "entryLower": 16.911483284175944,
-      "entryUpper": 19.875804682632626,
-      "mean": 18.393643983404285,
-      "spread": 17.309282901117086
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.2664038025406796
     },
     {
       "date": "2025-12-04",
-      "entryLower": 16.92277489603026,
-      "entryUpper": 19.884330277013706,
-      "mean": 18.403552586521982,
-      "spread": 18.492524310903008
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.08316239275478665
     },
     {
       "date": "2025-12-05",
-      "entryLower": 16.898707564806568,
-      "entryUpper": 19.883400950247843,
-      "mean": 18.391054257527205,
-      "spread": 16.669260087177037
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.9064266164807293
     },
     {
       "date": "2025-12-08",
-      "entryLower": 16.86707632932665,
-      "entryUpper": 19.825936830145416,
-      "mean": 18.346506579736033,
-      "spread": 17.455997746180373
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.1196889574773934
     },
     {
       "date": "2025-12-09",
-      "entryLower": 16.877248672168648,
-      "entryUpper": 19.911360404252264,
-      "mean": 18.394304538210456,
-      "spread": 20.964075410058797
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.388388706401031
     },
     {
       "date": "2025-12-10",
-      "entryLower": 16.885332546371973,
-      "entryUpper": 19.87114094934,
-      "mean": 18.378236747855986,
-      "spread": 20.12868571704388
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 1.552999013386085
     },
     {
       "date": "2025-12-11",
-      "entryLower": 16.897674413602417,
-      "entryUpper": 19.878408056985563,
-      "mean": 18.38804123529399,
-      "spread": 18.297675490396074
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.2780112132616921
     },
     {
       "date": "2025-12-12",
-      "entryLower": 16.870215410073115,
-      "entryUpper": 19.84510365514724,
-      "mean": 18.357659532610178,
-      "spread": 17.602243803265708
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.9734429003920866
     },
     {
       "date": "2025-12-15",
-      "entryLower": 16.802562592067055,
-      "entryUpper": 19.833034108311892,
-      "mean": 18.317798350189474,
-      "spread": 16.112589306737206
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -2.463097396920574
     },
     {
       "date": "2025-12-16",
-      "entryLower": 16.815168144071478,
-      "entryUpper": 19.841532817689057,
-      "mean": 18.328350480880268,
-      "spread": 18.349887630728944
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.22579907292885082
     },
     {
       "date": "2025-12-17",
-      "entryLower": 16.81076838058431,
-      "entryUpper": 19.81922719576441,
-      "mean": 18.31499778817436,
-      "spread": 18.9158151594161
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.3401284557583324
     },
     {
       "date": "2025-12-18",
-      "entryLower": 16.81367857846412,
-      "entryUpper": 19.82460433262454,
-      "mean": 18.31914145554433,
-      "spread": 18.881869981007412
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.30618327734964623
     },
     {
       "date": "2025-12-19",
-      "entryLower": 16.808983878133418,
-      "entryUpper": 19.800256168474178,
-      "mean": 18.304620023303798,
-      "spread": 18.874743926905992
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.29905722324821227
     },
     {
       "date": "2025-12-22",
-      "entryLower": 16.781058526898512,
-      "entryUpper": 19.780282330203534,
-      "mean": 18.280670428551023,
-      "spread": 17.32968761232452
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -1.2459990913332604
     },
     {
       "date": "2025-12-23",
-      "entryLower": 16.81330077143508,
-      "entryUpper": 19.80371026917731,
-      "mean": 18.308505520306195,
-      "spread": 18.89650627693679
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.32081957327901023
     },
     {
       "date": "2025-12-24",
-      "entryLower": 16.816296209416606,
-      "entryUpper": 19.809846410290447,
-      "mean": 18.313071309853527,
-      "spread": 18.953715400774186
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.37802869711640597
     },
     {
       "date": "2025-12-25",
-      "entryLower": 16.814024680254786,
-      "entryUpper": 19.880216668116585,
-      "mean": 18.347120674185685,
-      "spread": 20.940644740912433
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 2.3649580372546666
     },
     {
       "date": "2025-12-26",
-      "entryLower": 16.795180148086214,
-      "entryUpper": 19.9506701904449,
-      "mean": 18.372925169265557,
-      "spread": 21.780617064883543
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 3.2049303612257916
     },
     {
       "date": "2025-12-29",
-      "entryLower": 16.82146640450144,
-      "entryUpper": 19.96946511705094,
-      "mean": 18.39546576077619,
-      "spread": 18.80290838859767
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.2272216849399058
     },
     {
       "date": "2025-12-30",
-      "entryLower": 16.806082755596904,
-      "entryUpper": 19.95563301887244,
-      "mean": 18.380857887234672,
-      "spread": 17.86770867826489
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": -0.7079780253928902
     },
     {
       "date": "2025-12-31",
-      "entryLower": 16.875186032551312,
-      "entryUpper": 19.976039012283245,
-      "mean": 18.42561252241728,
-      "spread": 18.909914206160536
+      "entryLower": -1.6930208467789951,
+      "entryUpper": 1.69302084677858,
+      "mean": -2.0758779310898926e-13,
+      "spread": 0.3342275025027561
     }
   ],
   "symbols": {
     "A": "SPY",
     "B": "IWM"
   },
-  "trades": 33,
+  "trades": 42,
+  "tradingDays": 260,
   "zHistory": [
     {
+      "date": "2025-01-02",
+      "z": -0.07243617725275353
+    },
+    {
+      "date": "2025-01-03",
+      "z": 0.73195070547835
+    },
+    {
+      "date": "2025-01-06",
+      "z": 0.4685123395317291
+    },
+    {
+      "date": "2025-01-07",
+      "z": 0.12267882011859277
+    },
+    {
+      "date": "2025-01-08",
+      "z": -1.197581739089709
+    },
+    {
+      "date": "2025-01-09",
+      "z": 0.44779123994520786
+    },
+    {
+      "date": "2025-01-10",
+      "z": -0.8109780378700202
+    },
+    {
+      "date": "2025-01-13",
+      "z": 1.0474224429828347
+    },
+    {
+      "date": "2025-01-14",
+      "z": -1.4369378955111902
+    },
+    {
+      "date": "2025-01-15",
+      "z": -0.23785446926272938
+    },
+    {
+      "date": "2025-01-16",
+      "z": -0.10554915560605659
+    },
+    {
+      "date": "2025-01-17",
+      "z": -1.4955680805008336
+    },
+    {
+      "date": "2025-01-20",
+      "z": 1.7101347563449854
+    },
+    {
+      "date": "2025-01-21",
+      "z": 1.4439473745761822
+    },
+    {
+      "date": "2025-01-22",
+      "z": -0.5808744013269869
+    },
+    {
+      "date": "2025-01-23",
+      "z": 0.712535432600405
+    },
+    {
+      "date": "2025-01-24",
+      "z": 0.3120150059047011
+    },
+    {
+      "date": "2025-01-27",
+      "z": -2.832994282146335
+    },
+    {
+      "date": "2025-01-28",
+      "z": 0.20012650488557235
+    },
+    {
+      "date": "2025-01-29",
+      "z": -0.11535410072289326
+    },
+    {
+      "date": "2025-01-30",
+      "z": 0.05486550530359252
+    },
+    {
+      "date": "2025-01-31",
+      "z": -1.163891725710129
+    },
+    {
+      "date": "2025-02-03",
+      "z": -0.30149414619489157
+    },
+    {
+      "date": "2025-02-04",
+      "z": -0.20827867685949863
+    },
+    {
+      "date": "2025-02-05",
+      "z": 1.228347813576815
+    },
+    {
+      "date": "2025-02-06",
+      "z": 0.331648041686355
+    },
+    {
+      "date": "2025-02-07",
+      "z": -0.0015222907395990041
+    },
+    {
+      "date": "2025-02-10",
+      "z": 1.6189344783482575
+    },
+    {
+      "date": "2025-02-11",
+      "z": -0.574346916513742
+    },
+    {
+      "date": "2025-02-12",
+      "z": -0.4009256448236582
+    },
+    {
+      "date": "2025-02-13",
+      "z": -1.8882605468872569
+    },
+    {
+      "date": "2025-02-14",
+      "z": 1.6802340873238326
+    },
+    {
+      "date": "2025-02-17",
+      "z": 1.0532714819115125
+    },
+    {
+      "date": "2025-02-18",
+      "z": 1.0112232217249408
+    },
+    {
+      "date": "2025-02-19",
+      "z": 0.7398388239619468
+    },
+    {
+      "date": "2025-02-20",
+      "z": 0.15964195755939656
+    },
+    {
+      "date": "2025-02-21",
+      "z": 0.27083753962227286
+    },
+    {
+      "date": "2025-02-24",
+      "z": -0.22990045143064236
+    },
+    {
+      "date": "2025-02-25",
+      "z": -0.1732272917819758
+    },
+    {
+      "date": "2025-02-26",
+      "z": 0.09932664312232395
+    },
+    {
+      "date": "2025-02-27",
+      "z": 1.6323716790628748
+    },
+    {
+      "date": "2025-02-28",
+      "z": 0.6253532066774807
+    },
+    {
+      "date": "2025-03-03",
+      "z": -0.009059037009795722
+    },
+    {
+      "date": "2025-03-04",
+      "z": -0.5581159416931312
+    },
+    {
+      "date": "2025-03-05",
+      "z": -0.6299698349290439
+    },
+    {
+      "date": "2025-03-06",
+      "z": 1.740511106988254
+    },
+    {
+      "date": "2025-03-07",
+      "z": 0.5784632755720124
+    },
+    {
+      "date": "2025-03-10",
+      "z": 0.11507664744853793
+    },
+    {
+      "date": "2025-03-11",
+      "z": -0.31410962889169897
+    },
+    {
+      "date": "2025-03-12",
+      "z": -1.1366916250346
+    },
+    {
+      "date": "2025-03-13",
+      "z": -0.04720079343063996
+    },
+    {
+      "date": "2025-03-14",
+      "z": 0.9545097049061995
+    },
+    {
+      "date": "2025-03-17",
+      "z": -0.37896302195526055
+    },
+    {
+      "date": "2025-03-18",
+      "z": -0.21063622826546066
+    },
+    {
+      "date": "2025-03-19",
+      "z": -0.2022504669799375
+    },
+    {
+      "date": "2025-03-20",
+      "z": 0.13905812418807867
+    },
+    {
+      "date": "2025-03-21",
+      "z": -1.6523777114143803
+    },
+    {
+      "date": "2025-03-24",
+      "z": -0.2299571046026247
+    },
+    {
+      "date": "2025-03-25",
+      "z": -0.8955930906850491
+    },
+    {
+      "date": "2025-03-26",
+      "z": 0.9414078134858344
+    },
+    {
       "date": "2025-03-27",
-      "z": -0.8721680507658847
+      "z": -0.8027584941280335
     },
     {
       "date": "2025-03-28",
-      "z": 0.6346180300178785
+      "z": 0.6202576952265263
     },
     {
       "date": "2025-03-31",
-      "z": 1.63278542134746
+      "z": 1.616191858528492
     },
     {
       "date": "2025-04-01",
-      "z": -0.35116699168934384
+      "z": -0.3068004274701038
     },
     {
       "date": "2025-04-02",
-      "z": -0.6760210448527555
+      "z": -0.6042348384461301
     },
     {
       "date": "2025-04-03",
-      "z": 0.20249852177096786
+      "z": 0.23237532852595302
     },
     {
       "date": "2025-04-04",
-      "z": -0.03456691665640834
+      "z": 0.019932889908816608
     },
     {
       "date": "2025-04-07",
-      "z": -1.1083812036725138
+      "z": -1.0349990801463915
     },
     {
       "date": "2025-04-08",
-      "z": 0.4916348589108294
+      "z": 0.508960770001996
     },
     {
       "date": "2025-04-09",
-      "z": 2.125688363965694
+      "z": 2.1530539489422735
     },
     {
       "date": "2025-04-10",
-      "z": -0.344344855293808
+      "z": -0.24641160724534616
     },
     {
       "date": "2025-04-11",
-      "z": -0.2937219224033009
+      "z": -0.16873461865906406
     },
     {
       "date": "2025-04-14",
-      "z": -1.1892678604811922
+      "z": -1.050503939584458
     },
     {
       "date": "2025-04-15",
-      "z": 0.3690268109530222
+      "z": 0.3861586208717481
     },
     {
       "date": "2025-04-16",
-      "z": -1.403626262052361
+      "z": -1.2745394634136564
     },
     {
       "date": "2025-04-17",
-      "z": -1.2099005212392449
+      "z": -1.1338944614140443
     },
     {
       "date": "2025-04-18",
-      "z": 1.4212487940216065
+      "z": 1.38134369235293
     },
     {
       "date": "2025-04-21",
-      "z": -1.0896879119479577
+      "z": -0.9150044383663487
     },
     {
       "date": "2025-04-22",
-      "z": 1.2305883646088476
+      "z": 1.178679371319351
     },
     {
       "date": "2025-04-23",
-      "z": 1.659156688567527
+      "z": 1.6300222028664273
     },
     {
       "date": "2025-04-24",
-      "z": 0.2159209967723858
+      "z": 0.30270242363692784
     },
     {
       "date": "2025-04-25",
-      "z": 0.5297944213027939
+      "z": 0.6152003462139213
     },
     {
       "date": "2025-04-28",
-      "z": 2.0283918206080447
+      "z": 2.0841213873344904
     },
     {
       "date": "2025-04-29",
-      "z": -0.3714980219885881
+      "z": -0.1766163616519307
     },
     {
       "date": "2025-04-30",
-      "z": -0.78437751562828
+      "z": -0.5917860657368383
     },
     {
       "date": "2025-05-01",
-      "z": -1.562979588817718
+      "z": -1.381041234025311
     },
     {
       "date": "2025-05-02",
-      "z": -0.029930254640967182
+      "z": 0.08732288042380532
     },
     {
       "date": "2025-05-05",
-      "z": 1.5569019030787152
+      "z": 1.6046564673687316
     },
     {
       "date": "2025-05-06",
-      "z": 0.9418670148733514
+      "z": 1.04636664395213
     },
     {
       "date": "2025-05-07",
-      "z": -1.1318518736946395
+      "z": -0.9616702205745358
     },
     {
       "date": "2025-05-08",
-      "z": -1.0856887041632481
+      "z": -0.8701601273665847
     },
     {
       "date": "2025-05-09",
-      "z": -0.6735776039917298
+      "z": -0.507052251883319
     },
     {
       "date": "2025-05-12",
-      "z": 0.25452111349877077
+      "z": 0.33457792724069296
     },
     {
       "date": "2025-05-13",
-      "z": -0.31004151578821615
+      "z": -0.19947001907600687
     },
     {
       "date": "2025-05-14",
-      "z": 0.18707192608012446
+      "z": 0.24240967775627864
     },
     {
       "date": "2025-05-15",
-      "z": 0.27345884735062864
+      "z": 0.32329893923442526
     },
     {
       "date": "2025-05-16",
-      "z": -0.3954205265048758
+      "z": -0.29085322995596163
     },
     {
       "date": "2025-05-19",
-      "z": -0.10217655980405269
+      "z": -0.022062143148010107
     },
     {
       "date": "2025-05-20",
-      "z": 0.19570471035980033
+      "z": 0.2542283090312958
     },
     {
       "date": "2025-05-21",
-      "z": -0.11826926449711601
+      "z": -0.031645710303517385
     },
     {
       "date": "2025-05-22",
-      "z": 0.6023671325384711
+      "z": 0.5897070529774696
     },
     {
       "date": "2025-05-23",
-      "z": 2.1345410582434736
+      "z": 2.0377501980168127
     },
     {
       "date": "2025-05-26",
-      "z": 0.6490419308123334
+      "z": 0.6900233466219322
     },
     {
       "date": "2025-05-27",
-      "z": -0.00043385352731068204
+      "z": 0.10367018086012605
     },
     {
       "date": "2025-05-28",
-      "z": -1.920573197129427
+      "z": -1.7216524934090514
     },
     {
       "date": "2025-05-29",
-      "z": 0.4392376227276348
+      "z": 0.46754781212376734
     },
     {
       "date": "2025-05-30",
-      "z": -2.114701722202886
+      "z": -1.9918020676593169
     },
     {
       "date": "2025-06-02",
-      "z": -1.470351882866115
+      "z": -1.4307356867878351
     },
     {
       "date": "2025-06-03",
-      "z": 0.9582211311012897
+      "z": 0.953638154344833
     },
     {
       "date": "2025-06-04",
-      "z": 0.7728144848336799
+      "z": 0.799453772536722
     },
     {
       "date": "2025-06-05",
-      "z": -0.16179077371539313
+      "z": -0.10860628527919584
     },
     {
       "date": "2025-06-06",
-      "z": -1.7757313579092455
+      "z": -1.755768584501049
     },
     {
       "date": "2025-06-09",
-      "z": -0.3439039914785677
+      "z": -0.33661415450387744
     },
     {
       "date": "2025-06-10",
-      "z": -0.6600475997198674
+      "z": -0.6593827974973336
     },
     {
       "date": "2025-06-11",
-      "z": 0.7146769046544719
+      "z": 0.7249923905214758
     },
     {
       "date": "2025-06-12",
-      "z": 2.286350557645937
+      "z": 2.4414109315460037
     },
     {
       "date": "2025-06-13",
-      "z": 0.20362531514208423
+      "z": 0.29080564581583007
     },
     {
       "date": "2025-06-16",
-      "z": -0.8018601846264454
+      "z": -0.7493815388384348
     },
     {
       "date": "2025-06-17",
-      "z": -1.2018384829490598
+      "z": -1.1707164866372424
     },
     {
       "date": "2025-06-18",
-      "z": -0.05202134317694678
+      "z": 0.00042255444143749155
     },
     {
       "date": "2025-06-19",
-      "z": -0.18880733245368486
+      "z": -0.12749562668310196
     },
     {
       "date": "2025-06-20",
-      "z": -1.1500199201713337
+      "z": -1.1476539427082377
     },
     {
       "date": "2025-06-23",
-      "z": 0.17486259853336422
+      "z": 0.18801853970642662
     },
     {
       "date": "2025-06-24",
-      "z": -1.104614924021638
+      "z": -1.1262629297711295
     },
     {
       "date": "2025-06-25",
-      "z": 1.2041182815002576
+      "z": 1.2667890651723328
     },
     {
       "date": "2025-06-26",
-      "z": 1.1221340625733087
+      "z": 1.2111750303271198
     },
     {
       "date": "2025-06-27",
-      "z": 1.1320928812266309
+      "z": 1.2553105099534905
     },
     {
       "date": "2025-06-30",
-      "z": -0.45153496925195646
+      "z": -0.3937183659137198
     },
     {
       "date": "2025-07-01",
-      "z": 0.5601119588441318
+      "z": 0.6639311261043356
     },
     {
       "date": "2025-07-02",
-      "z": -0.06674276188041098
+      "z": -0.024062193082669516
     },
     {
       "date": "2025-07-03",
-      "z": -0.32604381060666354
+      "z": -0.2860070585140956
     },
     {
       "date": "2025-07-04",
-      "z": -0.28045728021055977
+      "z": -0.2413693561127436
     },
     {
       "date": "2025-07-07",
-      "z": -1.2763540518063903
+      "z": -1.253707236009483
     },
     {
       "date": "2025-07-08",
-      "z": -1.3612717283161289
+      "z": -1.390360979703895
     },
     {
       "date": "2025-07-09",
-      "z": 0.8894766458482708
+      "z": 0.953198725514406
     },
     {
       "date": "2025-07-10",
-      "z": -0.15955298296554393
+      "z": -0.0982862411107925
     },
     {
       "date": "2025-07-11",
-      "z": 0.28776739080657077
+      "z": 0.33144448700551
     },
     {
       "date": "2025-07-14",
-      "z": 1.0843163981190957
+      "z": 1.1606879337080513
     },
     {
       "date": "2025-07-15",
-      "z": -1.725961474957709
+      "z": -1.7163208657165703
     },
     {
       "date": "2025-07-16",
-      "z": -0.7040022778974435
+      "z": -0.7078796530178478
     },
     {
       "date": "2025-07-17",
-      "z": 0.30038066869813623
+      "z": 0.2912382966508979
     },
     {
       "date": "2025-07-18",
-      "z": 0.5370490425477422
+      "z": 0.5247141124223585
     },
     {
       "date": "2025-07-21",
-      "z": -0.24669332957860166
+      "z": -0.2843779369768842
     },
     {
       "date": "2025-07-22",
-      "z": 1.268277578084001
+      "z": 1.2035627104301232
     },
     {
       "date": "2025-07-23",
-      "z": 0.3698596051710143
+      "z": 0.34788546411827387
     },
     {
       "date": "2025-07-24",
-      "z": -1.1769127794655068
+      "z": -1.1381905632340714
     },
     {
       "date": "2025-07-25",
-      "z": -0.8588034497242922
+      "z": -0.8530459367970373
     },
     {
       "date": "2025-07-28",
-      "z": 1.0570439128759972
+      "z": 0.9759502497425613
     },
     {
       "date": "2025-07-29",
-      "z": 0.6825340278396995
+      "z": 0.6068832020496147
     },
     {
       "date": "2025-07-30",
-      "z": -1.8837485963485123
+      "z": -1.8803253926052954
     },
     {
       "date": "2025-07-31",
-      "z": 1.5825195326344872
+      "z": 1.5438965216872298
     },
     {
       "date": "2025-08-01",
-      "z": 0.7608542506535565
+      "z": 0.7580140193484483
     },
     {
       "date": "2025-08-04",
-      "z": 1.5111502403501151
+      "z": 1.5479949043422014
     },
     {
       "date": "2025-08-05",
-      "z": -0.293563954465
+      "z": -0.26989429567768425
     },
     {
       "date": "2025-08-06",
-      "z": -0.19105575550830775
+      "z": -0.17359498433917572
     },
     {
       "date": "2025-08-07",
-      "z": -1.0253660744514759
+      "z": -1.045066046752987
     },
     {
       "date": "2025-08-08",
-      "z": 2.5754347034430927
+      "z": 2.8243738449750087
     },
     {
       "date": "2025-08-11",
-      "z": -0.06541333256148893
+      "z": -0.022651050942448132
     },
     {
       "date": "2025-08-12",
-      "z": 1.5819007575070843
+      "z": 1.8167725906149572
     },
     {
       "date": "2025-08-13",
-      "z": -0.5383328003636556
+      "z": -0.5289252494540524
     },
     {
       "date": "2025-08-14",
-      "z": 0.2482568390399931
+      "z": 0.3351754140134064
     },
     {
       "date": "2025-08-15",
-      "z": -1.465272586318076
+      "z": -1.599777427133942
     },
     {
       "date": "2025-08-18",
-      "z": -0.2225299892816997
+      "z": -0.2573739646302877
     },
     {
       "date": "2025-08-19",
-      "z": 1.083692922756005
+      "z": 1.1953314310689729
     },
     {
       "date": "2025-08-20",
-      "z": -1.0742993290682497
+      "z": -1.1556123335567423
     },
     {
       "date": "2025-08-21",
-      "z": 1.156375612584887
+      "z": 1.2966967682595052
     },
     {
       "date": "2025-08-22",
-      "z": 0.4417514635958049
+      "z": 0.5403476135355734
     },
     {
       "date": "2025-08-25",
-      "z": -0.9433170274889967
+      "z": -0.9206383788359307
     },
     {
       "date": "2025-08-26",
-      "z": -0.3846486260838126
+      "z": -0.3495506493002915
     },
     {
       "date": "2025-08-27",
-      "z": -0.3264081738830335
+      "z": -0.30548432276589965
     },
     {
       "date": "2025-08-28",
-      "z": 0.08765246257556407
+      "z": 0.1329636788092639
     },
     {
       "date": "2025-08-29",
-      "z": -0.4371186164037869
+      "z": -0.38369594167509324
     },
     {
       "date": "2025-09-01",
-      "z": -0.7232492330685365
+      "z": -0.6848528744779212
     },
     {
       "date": "2025-09-02",
-      "z": -0.19558028796438226
+      "z": -0.13328006670162543
     },
     {
       "date": "2025-09-03",
-      "z": -0.8986987315650745
+      "z": -0.8826758316887534
     },
     {
       "date": "2025-09-04",
-      "z": -1.1408004493229942
+      "z": -1.1471905000427807
     },
     {
       "date": "2025-09-05",
-      "z": 0.17057736843487847
+      "z": 0.14630395852566544
     },
     {
       "date": "2025-09-08",
-      "z": 1.1288226417442848
+      "z": 1.1312601818949737
     },
     {
       "date": "2025-09-09",
-      "z": -1.4167484429361905
+      "z": -1.4106251082149839
     },
     {
       "date": "2025-09-10",
-      "z": 0.1946639191163854
+      "z": 0.20314881869087806
     },
     {
       "date": "2025-09-11",
-      "z": -0.4822784704653082
+      "z": -0.4803333032353627
     },
     {
       "date": "2025-09-12",
-      "z": -0.8311974155424382
+      "z": -0.8197372494221452
     },
     {
       "date": "2025-09-15",
-      "z": 1.0713962411271576
+      "z": 1.1008760202439116
     },
     {
       "date": "2025-09-16",
-      "z": -0.37799479615424464
+      "z": -0.33985793120741453
     },
     {
       "date": "2025-09-17",
-      "z": 1.72425943043493
+      "z": 1.784077099423955
     },
     {
       "date": "2025-09-18",
-      "z": -0.628501463253252
+      "z": -0.6140128477614112
     },
     {
       "date": "2025-09-19",
-      "z": 0.6043358552297176
+      "z": 0.6020901128911794
     },
     {
       "date": "2025-09-22",
-      "z": -0.060804261065654314
+      "z": -0.050626513062050064
     },
     {
       "date": "2025-09-23",
-      "z": -0.6042874639061552
+      "z": -0.6088007121782684
     },
     {
       "date": "2025-09-24",
-      "z": 0.8118656147445898
+      "z": 0.8089374825724018
     },
     {
       "date": "2025-09-25",
-      "z": 0.03342527965405625
+      "z": 0.0408003730807564
     },
     {
       "date": "2025-09-26",
-      "z": 0.805620050670366
+      "z": 0.8295301217870545
     },
     {
       "date": "2025-09-29",
-      "z": 0.08817301353487834
+      "z": 0.1353627234042758
     },
     {
       "date": "2025-09-30",
-      "z": -1.0384672274751243
+      "z": -0.9563633675972819
     },
     {
       "date": "2025-10-01",
-      "z": 0.03368008127194033
+      "z": 0.07377203261817712
     },
     {
       "date": "2025-10-02",
-      "z": 0.18766510143165221
+      "z": 0.22822838450327024
     },
     {
       "date": "2025-10-03",
-      "z": 1.1386510883565697
+      "z": 1.1742281800622585
     },
     {
       "date": "2025-10-06",
-      "z": -0.8482322476037476
+      "z": -0.7975427883281778
     },
     {
       "date": "2025-10-07",
-      "z": 0.06426694348889214
+      "z": 0.11942751024178763
     },
     {
       "date": "2025-10-08",
-      "z": -1.7673432793582093
+      "z": -1.666406373856617
     },
     {
       "date": "2025-10-09",
-      "z": 0.814832975527247
+      "z": 0.8439258146642162
     },
     {
       "date": "2025-10-10",
-      "z": -1.036811351730387
+      "z": -0.9885795591667609
     },
     {
       "date": "2025-10-13",
-      "z": -1.7494112738518264
+      "z": -1.7563966661646984
     },
     {
       "date": "2025-10-14",
-      "z": 0.09137306066383898
+      "z": 0.07400268652678578
     },
     {
       "date": "2025-10-15",
-      "z": 1.2753725836775187
+      "z": 1.2817015243600878
     },
     {
       "date": "2025-10-16",
-      "z": -1.4735636765075217
+      "z": -1.501217622137389
     },
     {
       "date": "2025-10-17",
-      "z": -1.003769879486537
+      "z": -1.0306401246540866
     },
     {
       "date": "2025-10-20",
-      "z": -0.60688912642101
+      "z": -0.6512004771070629
     },
     {
       "date": "2025-10-21",
-      "z": -0.9842673416878964
+      "z": -1.0657313028653514
     },
     {
       "date": "2025-10-22",
-      "z": 0.5624873705559146
+      "z": 0.5324504163687078
     },
     {
       "date": "2025-10-23",
-      "z": -0.6720568790879609
+      "z": -0.7165970075113264
     },
     {
       "date": "2025-10-24",
-      "z": -0.5657274780660194
+      "z": -0.6344667743900477
     },
     {
       "date": "2025-10-27",
-      "z": 0.8967790296606024
+      "z": 0.7550495745199841
     },
     {
       "date": "2025-10-28",
-      "z": -0.5534343496679316
+      "z": -0.6334430502744661
     },
     {
       "date": "2025-10-29",
-      "z": 0.7368500236294101
+      "z": 0.6147614679953025
     },
     {
       "date": "2025-10-30",
-      "z": -0.8100644288031086
+      "z": -0.8636369929886062
     },
     {
       "date": "2025-10-31",
-      "z": -1.0841326611095072
+      "z": -1.114633065030439
     },
     {
       "date": "2025-11-03",
-      "z": -1.7451710070785014
+      "z": -1.7710807190966718
     },
     {
       "date": "2025-11-04",
-      "z": 2.5020257651302042
+      "z": 2.128292682537937
     },
     {
       "date": "2025-11-05",
-      "z": 0.020952966421020177
+      "z": -0.15297728562767687
     },
     {
       "date": "2025-11-06",
-      "z": 0.6648806800197509
+      "z": 0.44250132131676473
     },
     {
       "date": "2025-11-07",
-      "z": 0.33613257427138543
+      "z": 0.1625951534706214
     },
     {
       "date": "2025-11-10",
-      "z": 0.5632679725357557
+      "z": 0.379761702090275
     },
     {
       "date": "2025-11-11",
-      "z": 0.454569085662569
+      "z": 0.2587319065971582
     },
     {
       "date": "2025-11-12",
-      "z": 2.475708619397772
+      "z": 2.215542312500149
     },
     {
       "date": "2025-11-13",
-      "z": -0.8316788986786444
+      "z": -0.8904792288746474
     },
     {
       "date": "2025-11-14",
-      "z": -1.3634110972989368
+      "z": -1.4265658398261198
     },
     {
       "date": "2025-11-17",
-      "z": -0.7409352657657574
+      "z": -0.8459406370409571
     },
     {
       "date": "2025-11-18",
-      "z": -1.0710343992106304
+      "z": -1.1758556569936816
     },
     {
       "date": "2025-11-19",
-      "z": 1.2352096892053173
+      "z": 1.0239152745409221
     },
     {
       "date": "2025-11-20",
-      "z": 1.2801019748911255
+      "z": 1.0992737022328785
     },
     {
       "date": "2025-11-21",
-      "z": -0.6507240561442618
+      "z": -0.7683814833314582
     },
     {
       "date": "2025-11-24",
-      "z": -1.103932937463301
+      "z": -1.2235464271651777
     },
     {
       "date": "2025-11-25",
-      "z": 0.012381264955870795
+      "z": -0.13680953147680774
     },
     {
       "date": "2025-11-26",
-      "z": 1.7929092916096092
+      "z": 1.6810111108798422
     },
     {
       "date": "2025-11-27",
-      "z": -2.4927338096756455
+      "z": -2.737323190372107
     },
     {
       "date": "2025-11-28",
-      "z": 0.8546646891384534
+      "z": 0.7760301606188637
     },
     {
       "date": "2025-12-01",
-      "z": -0.7227108547828043
+      "z": -0.9096897910355062
     },
     {
       "date": "2025-12-02",
-      "z": 1.3650004640957696
+      "z": 1.317786026593585
     },
     {
       "date": "2025-12-03",
-      "z": -0.7316083086346514
+      "z": -0.8976171592570653
     },
     {
       "date": "2025-12-04",
-      "z": 0.06008445761462023
+      "z": -0.058944856760251234
     },
     {
       "date": "2025-12-05",
-      "z": -1.1537494462571805
+      "z": -1.3512603487011532
     },
     {
       "date": "2025-12-08",
-      "z": -0.6019268791544868
+      "z": -0.7936268189071999
     },
     {
       "date": "2025-12-09",
-      "z": 1.6939197358322735
+      "z": 1.692871327092389
     },
     {
       "date": "2025-12-10",
-      "z": 1.1725125881807208
+      "z": 1.1007536142329921
     },
     {
       "date": "2025-12-11",
-      "z": -0.06063322370216917
+      "z": -0.19705218429443933
     },
     {
       "date": "2025-12-12",
-      "z": -0.5078615847807407
+      "z": -0.6899687518277112
     },
     {
       "date": "2025-12-15",
-      "z": -1.4553570503014137
+      "z": -1.7458242655003988
     },
     {
       "date": "2025-12-16",
-      "z": 0.014233016950288111
+      "z": -0.16004462557558558
     },
     {
       "date": "2025-12-17",
-      "z": 0.39941871114215133
+      "z": 0.24108040233929737
     },
     {
       "date": "2025-12-18",
-      "z": 0.37379103399379315
+      "z": 0.21702032406682598
     },
     {
       "date": "2025-12-19",
-      "z": 0.3811915788764564
+      "z": 0.21196943237934868
     },
     {
       "date": "2025-12-22",
-      "z": -0.6341526198735544
+      "z": -0.8831544587560699
     },
     {
       "date": "2025-12-23",
-      "z": 0.39325768398912514
+      "z": 0.22739441671232055
     },
     {
       "date": "2025-12-24",
-      "z": 0.4280162669285794
+      "z": 0.2679437984494049
     },
     {
       "date": "2025-12-25",
-      "z": 1.691690590148163
+      "z": 1.6762638511542554
     },
     {
       "date": "2025-12-26",
-      "z": 2.1598495636961577
+      "z": 2.271629697170357
     },
     {
       "date": "2025-12-29",
-      "z": 0.2588581921569478
+      "z": 0.16105296189761742
     },
     {
       "date": "2025-12-30",
-      "z": -0.3258555451254216
+      "z": -0.5018093144497622
     },
     {
       "date": "2025-12-31",
-      "z": 0.31236674999349767
+      "z": 0.23689785259682702
     }
   ]
 }

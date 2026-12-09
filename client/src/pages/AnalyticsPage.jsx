@@ -7,7 +7,7 @@ const VIEWS = [
   {
     id: 'pairs',
     label: 'Pairs trading',
-    intro: 'Cointegration test, rolling z-score, and a backtest of the spread on live prices.',
+    intro: 'Optional cointegration test, the OLS spread with its ±1.2σ entry band, and a daily backtest on live prices.',
   },
   {
     id: 'financials',

@@ -1,19 +1,23 @@
 """Pairs statistics: hedge ratio and cointegration."""
 
-import numpy as np
 import pandas as pd
+import statsmodels.api as sm
 from statsmodels.tsa.stattools import coint
 
 
-def hedge_ratio(a: pd.Series, b: pd.Series) -> float:
-    """OLS slope of A on B: units of B that hedge one unit of A."""
-    return float(np.polyfit(b.values, a.values, 1)[0])
+def hedge(y: pd.Series, x: pd.Series) -> tuple[float, pd.Series]:
+    """OLS of y on a constant and x: the hedge ratio (beta) and the residual spread."""
+    # has_constant="add": by default statsmodels skips the intercept when x itself is flat.
+    design = sm.add_constant(x, has_constant="add")
+    model = sm.OLS(y, design).fit()
+    return float(model.params.iloc[1]), y - model.predict(design)
 
 
 def cointegration(a: pd.Series, b: pd.Series) -> tuple[float, float]:
-    """Engle-Granger test on log prices. Returns (test statistic, p-value)."""
-    log_a = np.log(a.replace(0, np.nan)).dropna()
-    log_b = np.log(b.replace(0, np.nan)).dropna()
-    common = log_a.index.intersection(log_b.index)
-    stat, p_value, _ = coint(log_a.loc[common], log_b.loc[common], trend="c")
+    """Engle-Granger test of A on B over raw prices, as in the assignment notebook.
+
+    Runs on the dates both series have a price for. Returns (test statistic, p-value).
+    """
+    pair = pd.concat([a, b], axis=1, join="inner").dropna()
+    stat, p_value, _ = coint(pair.iloc[:, 0], pair.iloc[:, 1])
     return float(stat), float(p_value)

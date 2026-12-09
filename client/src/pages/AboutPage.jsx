@@ -18,7 +18,7 @@ const STEPS = [
 
 const FEATURES = [
   ['Chat', 'Retrieval over the Soros corpus with agentic tool calls'],
-  ['Pairs trading', 'Cointegration test, rolling z-score, and a spread backtest'],
+  ['Pairs trading', 'Engle–Granger cointegration test, OLS spread, and a mean-reversion backtest'],
   ['Financials', 'Live ratios scored against Soros-style checks, with full statements'],
   ['Model', 'Google Gemini with tool calls for live market data. If Gemini is out of quota or down, Gemma 3 answers locally through Ollama'],
 ]

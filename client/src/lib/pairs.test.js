@@ -2,64 +2,31 @@ import { describe, expect, it } from 'vitest'
 import { PAIRS_DEFAULTS, buildPairsSeries, cointegrationStatus, toPairsRequest } from './pairs.js'
 
 describe('toPairsRequest', () => {
-  it('maps the default form to the backend field names', () => {
+  it('maps the default form to the backend field names, with the cointegration test on', () => {
     expect(toPairsRequest(PAIRS_DEFAULTS)).toEqual({
       stock1: 'SPY',
       stock2: 'IWM',
       start_date: null,
       end_date: null,
-      z_threshold: 1,
-      exit_z: 0.25,
-      rolling_window: 60,
+      run_cointegration: true,
     })
   })
 
-  it('turns edited number fields (strings from inputs) into numbers and keeps dates', () => {
-    const body = toPairsRequest({
-      stock1: 'KO', stock2: 'PEP', startDate: '2024-01-02', endDate: '2025-06-30',
-      zThreshold: '1.5', exitZ: '0.1', rollingWindow: '90',
-    })
-    expect(body).toEqual({
-      stock1: 'KO',
-      stock2: 'PEP',
-      start_date: '2024-01-02',
-      end_date: '2025-06-30',
-      z_threshold: 1.5,
-      exit_z: 0.1,
-      rolling_window: 90,
-    })
-    expect(typeof body.z_threshold).toBe('number')
+  it('keeps the tickers and dates as entered', () => {
+    expect(toPairsRequest({ stock1: 'BTC-USD', stock2: 'GC=F', startDate: '2025-01-01', endDate: '2025-12-31', runCointegration: true }))
+      .toEqual({ stock1: 'BTC-USD', stock2: 'GC=F', start_date: '2025-01-01', end_date: '2025-12-31', run_cointegration: true })
   })
 
-  // A cleared number input gives '' and Number('') is 0, which would quietly run a different backtest.
-  const edited = (overrides) => toPairsRequest({ ...PAIRS_DEFAULTS, zThreshold: '1.5', exitZ: '0.1', rollingWindow: '90', ...overrides })
-
-  it.each([
-    ['rolling window', 'rollingWindow', 'rolling_window', 60],
-    ['entry z', 'zThreshold', 'z_threshold', 1],
-    ['exit z', 'exitZ', 'exit_z', 0.25],
-  ])('sends the default %s when its field is empty', (_label, field, key, fallback) => {
-    expect(edited({ [field]: '' })[key]).toBe(fallback)
+  it('skips the cointegration test only when it is switched off', () => {
+    expect(toPairsRequest({ ...PAIRS_DEFAULTS, runCointegration: false }).run_cointegration).toBe(false)
+    expect(toPairsRequest({ ...PAIRS_DEFAULTS, runCointegration: undefined }).run_cointegration).toBe(true)
   })
 
-  it.each([
-    ['whitespace', '  '],
-    ['an overflowing number', '1e999'],
-    ['text', 'abc'],
-    ['null', null],
-    ['undefined', undefined],
-    ['NaN', NaN],
-  ])('sends the default rolling window for %s', (_label, value) => {
-    expect(edited({ rollingWindow: value }).rolling_window).toBe(60)
-  })
-
-  it('leaves the other number fields alone when one falls back', () => {
-    expect(edited({ exitZ: '' })).toMatchObject({ z_threshold: 1.5, exit_z: 0.25, rolling_window: 90 })
-  })
-
-  it('sends an explicitly typed 0 as 0 so the backend can reject it', () => {
-    const body = edited({ zThreshold: '0', exitZ: '0', rollingWindow: '0' })
-    expect(body).toMatchObject({ z_threshold: 0, exit_z: 0, rolling_window: 0 })
+  it('does not send tuning fields; the model has fixed thresholds', () => {
+    const body = toPairsRequest({ ...PAIRS_DEFAULTS, zThreshold: '2', exitZ: '0.5', rollingWindow: '20' })
+    expect(body).not.toHaveProperty('z_threshold')
+    expect(body).not.toHaveProperty('exit_z')
+    expect(body).not.toHaveProperty('rolling_window')
   })
 })
 
@@ -149,22 +116,22 @@ describe('buildPairsSeries', () => {
     expect(z).toEqual([{ date: 'd1', z: -2.78 }, { date: 'd2', z: null }])
   })
 
-  it('converts cumulative return to percent and treats a missing point as flat', () => {
+  it('converts cumulative return to percent, treats a missing point as flat, and keeps the position', () => {
     const { pnl } = buildPairsSeries({
       pnlSeries: [
-        { date: 'd1', cumulativeReturn: 0.25 },
-        { date: 'd2', cumulativeReturn: -0.5 },
-        { date: 'd3', cumulativeReturn: null },
+        { date: 'd1', cumulativeReturn: 0.25, position: 1 },
+        { date: 'd2', cumulativeReturn: -0.5, position: -1 },
+        { date: 'd3', cumulativeReturn: null, position: 0 },
         { date: 'd4' },
-        { date: 'd5', cumulativeReturn: 0 },
+        { date: 'd5', cumulativeReturn: 0, position: 0 },
       ],
     })
     expect(pnl).toEqual([
-      { date: 'd1', pnl: 25 },
-      { date: 'd2', pnl: -50 },
-      { date: 'd3', pnl: 0 },
-      { date: 'd4', pnl: 0 },
-      { date: 'd5', pnl: 0 },
+      { date: 'd1', pnl: 25, position: 1 },
+      { date: 'd2', pnl: -50, position: -1 },
+      { date: 'd3', pnl: 0, position: 0 },
+      { date: 'd4', pnl: 0, position: null },
+      { date: 'd5', pnl: 0, position: 0 },
     ])
   })
 })

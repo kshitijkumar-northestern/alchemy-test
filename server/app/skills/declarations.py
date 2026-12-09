@@ -1,5 +1,7 @@
 """What Gemini sees of each skill: a name, a description, and its parameters as JSON Schema."""
 
+from ..market.pairs_model import DESCRIPTION as PAIRS_MODEL
+
 
 def _params(properties: dict, required: list[str]) -> dict:
     return {"type": "object", "properties": properties, "required": required}
@@ -33,15 +35,20 @@ DECLARATIONS = [
     {
         "name": "run_pairs_backtest",
         "description": (
-            "Test statistical cointegration between two stocks and compute "
-            "the current z-score of their price spread to identify mean-reversion "
-            "opportunities, a strategy Soros used in his macro plays."
+            "Run the app's pairs-trading model, the same one as its Pairs page, on two tickers: an "
+            "Engle-Granger cointegration test on raw prices, the hedge ratio, the latest z-score, the "
+            "model's position at the last close, the trade count, and the backtest's cumulative return. "
+            f"ticker1 is y and ticker2 is X, the hedge leg. The model: {PAIRS_MODEL}."
         ),
         "parameters": _params(
             {
-                "ticker1": _text("First stock ticker symbol"),
-                "ticker2": _text("Second stock ticker symbol"),
-                "period": _text("Lookback period: '1y' or '2y'. Defaults to '1y'."),
+                "ticker1": _text("First ticker, the y leg, e.g. BTC-USD"),
+                "ticker2": _text("Second ticker, the X (hedge) leg, e.g. GC=F"),
+                "period": _text(
+                    "Lookback period: '1y' or '2y'. Defaults to '1y'. Ignored when either date is given."
+                ),
+                "start_date": _text("Optional backtest start date, YYYY-MM-DD"),
+                "end_date": _text("Optional backtest end date, YYYY-MM-DD, exclusive. Defaults to today."),
             },
             ["ticker1", "ticker2"],
         ),

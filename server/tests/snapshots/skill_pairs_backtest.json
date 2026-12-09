@@ -2,9 +2,13 @@
   "cointegrated": true,
   "cointegration_note": "Statistically cointegrated \u2014 pair trading supported (p < 0.05)",
   "cointegration_p_value": 0.0,
+  "cumulative_return_pct": 159.67,
   "hedge_ratio": 2.014,
-  "latest_z_score": 0.312,
+  "latest_z_score": 0.237,
+  "model": "The Pairs page's model, the professor's from the assignment: OLS of the first ticker (y) on a constant and the second (X) over the window, spread = the residual; short the spread above its mean + 1.2 std, long it below mean - 1.2 std, flat once within 0.1 std of the mean, and a position can flip straight from short to long; each day's return goes to the position held at the previous close",
   "pair": "SPY / IWM",
   "period": "1y",
-  "signal": "Neutral \u2014 spread near equilibrium"
+  "position": "short the spread",
+  "signal": "Short the spread: SHORT SPY / LONG IWM until it is back near its mean",
+  "trades": 42
 }

@@ -41,17 +41,14 @@ export function PairsTradingContent() {
       {!result && !isLoading && (
         <p className="empty-hint">
           Pick two tickers that tend to move together, like SPY and IWM or KO and PEP, then run the backtest.
+          Stock A is y and stock B is X, the hedge leg. The professor&apos;s example is BTC-USD against GC=F for 2025.
         </p>
       )}
 
       {result && (
         <div className="results">
-          <PairsSummary result={result} rollingWindow={params.rollingWindow} />
-          <PairsCharts
-            result={result}
-            entryZ={result.entryZ ?? Number(params.zThreshold)}
-            exitZ={result.exitZ ?? Number(params.exitZ)}
-          />
+          <PairsSummary result={result} />
+          <PairsCharts result={result} entryZ={result.entryZ} exitZ={result.exitZ} />
           {result.sorosInsight && <PairsInsight text={result.sorosInsight} />}
         </div>
       )}

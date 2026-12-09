@@ -60,7 +60,8 @@ def test_ints_strings_and_bools_compare_exactly(actual, expected, message):
 @pytest.mark.parametrize(
     ("actual", "expected"),
     [
-        # Real pairs-backtest values: macOS Accelerate (snapshot) vs OpenBLAS (Linux CI).
+        # Real values from an earlier pairs-backtest snapshot (log-price cointegration):
+        # macOS Accelerate (snapshot) vs OpenBLAS (Linux CI).
         (2.0139749221935266, 2.013974922193526),  # hedgeRatio
         (-0.0004338535273051836, -0.00043385352731068204),  # zHistory[43].z, rel 1.3e-11 (worst)
         (-10.754638367573824, -10.754638367574103),  # cointegrationTestStatistic, abs 2.8e-13 (worst)

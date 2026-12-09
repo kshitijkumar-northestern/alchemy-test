@@ -1,17 +1,17 @@
 """The skill handlers: live market data and Soros-style analysis, each returning a JSON-able dict."""
 
-import numpy as np
 import pandas as pd
 import yfinance as yf
 
-from ..market import snapshot
-from ..market.prices import aligned, closing_prices
+from ..market import pairs_model, snapshot
+from ..market.pairs_model import ENTRY_SIGMA, backtest
+from ..market.prices import aligned, backtest_window, closing_prices
 from ..market.statements import first_statement, latest
-from ..market.stats import cointegration, hedge_ratio
+from ..market.stats import cointegration
+from ..utils.serialization import to_float
 
 MIN_OVERLAP_DAYS = 30
-Z_WINDOW, Z_MIN_PERIODS = 60, 20
-Z_ENTRY, Z_EXIT = 1.5, 0.3
+PAIRS_MODEL = f"The Pairs page's model, the professor's from the assignment: {pairs_model.DESCRIPTION}"
 
 REWARD_TO_RISK = 2.0  # assumed by the Kelly sizing
 MAX_POSITION = 0.30  # of the portfolio, whatever the Kelly fraction says
@@ -70,25 +70,44 @@ def analyze_financials(symbol: str) -> dict:
         return {"error": str(exc)}
 
 
-def _pair_signal(sym_a: str, sym_b: str, z: float | None) -> str:
-    if z is not None:
-        if z > Z_ENTRY:
-            return f"Spread extended: SHORT {sym_a} / LONG {sym_b}"
-        if z < -Z_ENTRY:
-            return f"Spread compressed: LONG {sym_a} / SHORT {sym_b}"
-        if abs(z) < Z_EXIT:
-            return "Mean-reversion complete — consider exiting the pair"
-    return "Neutral — spread near equilibrium"
+def _pair_position(sym_a: str, sym_b: str, position: int) -> tuple[str, str]:
+    """The model's position at the last close, as a name and a trading signal."""
+    if position < 0:
+        return (
+            "short the spread",
+            f"Short the spread: SHORT {sym_a} / LONG {sym_b} until it is back near its mean",
+        )
+    if position > 0:
+        return (
+            "long the spread",
+            f"Long the spread: LONG {sym_a} / SHORT {sym_b} until it is back near its mean",
+        )
+    return "flat", f"Flat: no open position; one opens if the spread moves beyond mean +/- {ENTRY_SIGMA} std"
 
 
-def run_pairs_backtest(ticker1: str, ticker2: str, period: str = "1y") -> dict:
-    """Cointegration and the current spread z-score for a pair, with a mean-reversion signal."""
+def run_pairs_backtest(
+    ticker1: str, ticker2: str, period: str = "1y", start_date: str | None = None, end_date: str | None = None
+) -> dict:
+    """The Pairs page's model on two tickers: cointegration, hedge ratio, position, and backtest return."""
     sym_a, sym_b = ticker1.upper().strip(), ticker2.upper().strip()
     if not sym_a or not sym_b:
         return {"error": "Both ticker symbols are required"}
+    if sym_a == sym_b:
+        return {"error": "Pick two different ticker symbols"}
 
+    # Dates take precedence over the period, and are read exactly as the Pairs page reads them. The
+    # default period is the page's default window too, so chat and page agree when neither has dates.
+    if start_date or end_date or period == "1y":
+        try:
+            start, end = backtest_window(start_date, end_date)
+        except (ValueError, TypeError):
+            return {"error": "Invalid date format. Use YYYY-MM-DD."}
+        window = {"start": start, "end": end}
+        label = f"{start.date()} to {end.date()}" if start_date or end_date else period
+    else:
+        window, label = {"period": period}, period
     try:
-        raw = yf.download([sym_a, sym_b], period=period, auto_adjust=False, progress=False)
+        raw = yf.download([sym_a, sym_b], **window, auto_adjust=False, progress=False)
         if raw is None or raw.empty:
             return {"error": "Failed to download price data"}
 
@@ -100,30 +119,34 @@ def run_pairs_backtest(ticker1: str, ticker2: str, period: str = "1y") -> dict:
         if len(a) < MIN_OVERLAP_DAYS:
             return {"error": "Need at least 30 overlapping trading days"}
 
-        beta = hedge_ratio(a, b)
-        _, p_value = cointegration(a, b)
-        p_value = round(p_value, 4)
+        try:  # as on the Pairs page, the backtest still runs without the test
+            p_value = to_float(cointegration(a, b)[1])
+        except Exception:
+            p_value = None
+        bt = backtest(a, b)
+        position, signal = _pair_position(sym_a, sym_b, int(bt.position.iloc[-1]))
+        beta, latest_z, final_return = (to_float(v) for v in (bt.beta, bt.z.iloc[-1], bt.final_return))
 
-        spread = a - beta * b
-        mean = spread.rolling(Z_WINDOW, min_periods=Z_MIN_PERIODS).mean()
-        std = spread.rolling(Z_WINDOW, min_periods=Z_MIN_PERIODS).std().replace(0, np.nan)
-        z = ((spread - mean) / std).dropna()
-        latest_z = round(float(z.iloc[-1]), 3) if not z.empty else None
-
-        cointegrated = p_value < 0.05
+        cointegrated = p_value < 0.05 if p_value is not None else None
         return {
             "pair": f"{sym_a} / {sym_b}",
-            "period": period,
-            "hedge_ratio": round(beta, 4),
-            "cointegration_p_value": p_value,
+            "period": label,
+            "model": PAIRS_MODEL,
+            "hedge_ratio": round(beta, 4) if beta is not None else None,
+            "cointegration_p_value": round(p_value, 4) if p_value is not None else None,
             "cointegrated": cointegrated,
             "cointegration_note": (
-                "Statistically cointegrated — pair trading supported (p < 0.05)"
+                "Cointegration test unavailable"
+                if cointegrated is None
+                else "Statistically cointegrated — pair trading supported (p < 0.05)"
                 if cointegrated
                 else "Not cointegrated — pair trading carries higher risk"
             ),
-            "latest_z_score": latest_z,
-            "signal": _pair_signal(sym_a, sym_b, latest_z),
+            "latest_z_score": round(latest_z, 3) if latest_z is not None else None,
+            "position": position,
+            "signal": signal,
+            "trades": bt.trades,
+            "cumulative_return_pct": round(final_return * 100, 2) if final_return is not None else None,
         }
     except Exception as exc:
         return {"error": str(exc)}

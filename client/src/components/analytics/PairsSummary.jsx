@@ -3,7 +3,7 @@ import { cointegrationStatus } from '../../lib/pairs.js'
 import { fmtDateLong, fmtNum, fmtPct } from '../../lib/format.js'
 
 /** Pair header with the cointegration verdict, then the backtest's headline numbers. */
-export function PairsSummary({ result, rollingWindow }) {
+export function PairsSummary({ result }) {
   const ret = result.cumulativeReturn != null ? result.cumulativeReturn * 100 : null
 
   return (
@@ -29,8 +29,8 @@ export function PairsSummary({ result, rollingWindow }) {
           trend={ret == null ? null : ret >= 0 ? 'up' : 'down'}
         />
         <Stat
-          label="Window"
-          value={`${result.rollingWindow ?? rollingWindow}d`}
+          label="Period"
+          value={result.tradingDays != null ? `${result.tradingDays} days` : '–'}
           note={result.dateRange ? `${fmtDateLong(result.dateRange.start)} to ${fmtDateLong(result.dateRange.end)}` : null}
         />
       </StatGrid>

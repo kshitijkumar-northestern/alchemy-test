@@ -6,9 +6,10 @@ import {
 import { ChartCard, ChartTooltip } from '../charts/ChartCard.jsx'
 import { useChartTheme } from '../../hooks/useChartTheme.js'
 import { buildPairsSeries } from '../../lib/pairs.js'
-import { fmtDateLong, fmtDateTick, fmtNum, fmtPct } from '../../lib/format.js'
+import { fmtCompact, fmtDateLong, fmtDateTick, fmtNum, fmtPct } from '../../lib/format.js'
 
 const dateCol = { key: 'date', label: 'Date', format: fmtDateLong }
+const POSITION_LABELS = { 1: 'Long', [-1]: 'Short', 0: 'Flat' }
 
 /** Normalized prices, spread with its entry band, z-score, and cumulative return. */
 export function PairsCharts({ result, entryZ, exitZ }) {
@@ -48,10 +49,10 @@ export function PairsCharts({ result, entryZ, exitZ }) {
 
       <ChartCard
         title="Spread and entry band"
-        hint={`Shaded band is the rolling mean ±${fmtNum(entryZ, 1)}σ, where trades open.`}
+        hint={`Spread is ${result.symbols.A} − (α + β·${result.symbols.B}) from one OLS over the window. Shaded band is its mean ±${fmtNum(entryZ, 1)}σ, where trades open.`}
         legend={[
           { label: 'Spread', color: t.c.s1 },
-          { label: 'Rolling mean', color: t.c.subtle },
+          { label: 'Mean', color: t.c.subtle },
           { label: 'Entry band', color: t.c.s1, shape: 'area' },
         ]}
         table={{
@@ -67,10 +68,10 @@ export function PairsCharts({ result, entryZ, exitZ }) {
           <ComposedChart data={spread} margin={t.margin}>
             <CartesianGrid vertical={false} />
             <XAxis dataKey="date" tickFormatter={fmtDateTick} {...t.xAxis} />
-            <YAxis domain={['auto', 'auto']} tickFormatter={(v) => fmtNum(v, 2)} {...t.yAxis} />
+            <YAxis domain={['auto', 'auto']} tickFormatter={fmtCompact} {...t.yAxis} />
             <Tooltip cursor={t.cursor} content={<ChartTooltip labelFormat={fmtDateLong} format={(v) => fmtNum(v, 3)} />} />
             <Area type="monotone" dataKey="band" name="Entry band" stroke="none" fill={t.c.s1} fillOpacity={0.1} isAnimationActive={t.animate} />
-            <Line type="monotone" dataKey="mean" name="Rolling mean" stroke={t.c.subtle} strokeWidth={1.25} dot={false} isAnimationActive={t.animate} />
+            <Line type="monotone" dataKey="mean" name="Mean" stroke={t.c.subtle} strokeWidth={1.25} dot={false} isAnimationActive={t.animate} />
             <Line type="monotone" dataKey="spread" name="Spread" stroke={t.c.s1} strokeWidth={2} dot={false} isAnimationActive={t.animate} />
           </ComposedChart>
         </ResponsiveContainer>
@@ -100,9 +101,11 @@ export function PairsCharts({ result, entryZ, exitZ }) {
 
       <ChartCard
         title="Cumulative return"
-        hint="Strategy P&L compounded across trades."
+        hint="Compounded daily. Each day's return goes to the position held at the previous close."
         table={{
-          columns: [dateCol, { key: 'pnl', label: 'Return', numeric: true, format: (v) => fmtPct(v, 2, { signed: true }) }],
+          columns: [dateCol,
+            { key: 'position', label: 'Position at close', format: (v) => POSITION_LABELS[v] ?? '–' },
+            { key: 'pnl', label: 'Return', numeric: true, format: (v) => fmtPct(v, 2, { signed: true }) }],
           rows: pnl,
         }}
       >

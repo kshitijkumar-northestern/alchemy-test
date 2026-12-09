@@ -1,25 +1,15 @@
-/** Initial values for the backtest form. Numbers stay as typed (strings) once edited. */
+/** Initial values for the backtest form. Stock A is y and stock B is X in the professor's model. */
 export const PAIRS_DEFAULTS = {
   stock1: 'SPY',
   stock2: 'IWM',
   startDate: '',
   endDate: '',
-  zThreshold: 1.0,
-  exitZ: 0.25,
-  rollingWindow: 60,
-}
-
-// A cleared or unusable number field means "use the default". Number('') is 0, so without this
-// an emptied input would send 0 instead.
-function numberOr(value, fallback) {
-  if (value == null || String(value).trim() === '') return fallback
-  const n = Number(value)
-  return Number.isFinite(n) ? n : fallback
+  runCointegration: true,
 }
 
 /**
- * Form values -> POST /api/pairs body. An empty date lets the backend pick the range; an empty
- * number field sends its PAIRS_DEFAULTS value. A typed 0 is sent as is for the backend to check.
+ * Form values -> POST /api/pairs body. An empty date lets the backend pick the range. The
+ * cointegration test is skipped only when it is switched off.
  */
 export function toPairsRequest(params) {
   return {
@@ -27,9 +17,7 @@ export function toPairsRequest(params) {
     stock2: params.stock2,
     start_date: params.startDate || null,
     end_date: params.endDate || null,
-    z_threshold: numberOr(params.zThreshold, PAIRS_DEFAULTS.zThreshold),
-    exit_z: numberOr(params.exitZ, PAIRS_DEFAULTS.exitZ),
-    rolling_window: numberOr(params.rollingWindow, PAIRS_DEFAULTS.rollingWindow),
+    run_cointegration: params.runCointegration !== false,
   }
 }
 
@@ -60,7 +48,9 @@ export function buildPairsSeries(result) {
       band: r.entryLower != null && r.entryUpper != null ? [r.entryLower, r.entryUpper] : null,
     })),
     z: (result?.zHistory || []).map((r) => ({ date: r.date, z: r.z })),
-    // Cumulative return in percent; a missing point counts as flat.
-    pnl: (result?.pnlSeries || []).map((r) => ({ date: r.date, pnl: (r.cumulativeReturn ?? 0) * 100 })),
+    // Cumulative return in percent; a missing point counts as flat. Position is the book at that close.
+    pnl: (result?.pnlSeries || []).map((r) => ({
+      date: r.date, pnl: (r.cumulativeReturn ?? 0) * 100, position: r.position ?? null,
+    })),
   }
 }

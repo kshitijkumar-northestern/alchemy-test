@@ -1,8 +1,12 @@
 """Gemini tools ("skills"): exact outputs pinned, plus validation and error handling."""
 
+import pandas as pd
 import pytest
 import yfinance
 
+from app.market.prices import backtest_window
+from app.schemas import PairsRequest
+from app.services import pairs
 from app.skills import SKILL_NAMES, execute_skill
 
 from .market_fakes import FakeTicker, price_frame
@@ -171,3 +175,102 @@ def test_pairs_with_missing_symbol(monkeypatch):
     monkeypatch.setattr(yfinance, "download", lambda symbols, **k: price_frame(symbols=("SPY", "QQQ")))
     result = execute_skill("run_pairs_backtest", {"ticker1": "SPY", "ticker2": "IWM"})
     assert result == {"error": "No data for one or both symbols: SPY, IWM"}
+
+
+@pytest.fixture
+def no_ai_note(monkeypatch):
+    monkeypatch.setattr(pairs, "_insight", lambda *a, **k: None)
+
+
+def test_pairs_skill_reproduces_the_professors_reference(recorded):
+    result = execute_skill(
+        "run_pairs_backtest",
+        {"ticker1": "BTC-USD", "ticker2": "GC=F", "start_date": "2025-01-01", "end_date": "2025-12-31"},
+    )
+    assert result["hedge_ratio"] == 3.5259
+    assert result["cumulative_return_pct"] == -6.84
+    assert (result["cointegrated"], result["trades"]) == (False, 3)
+    assert result["position"] == "long the spread"
+    assert result["signal"].startswith("Long the spread: LONG BTC-USD / SHORT GC=F")
+    assert result["period"] == "2025-01-01 to 2025-12-31"
+
+
+POSITION_NAMES = {1: "long the spread", -1: "short the spread", 0: "flat"}
+
+
+@pytest.mark.parametrize("legs", [("BTC-USD", "GC=F"), ("GC=F", "BTC-USD")])
+@pytest.mark.parametrize(
+    "window",
+    [
+        {"start_date": "2025-01-01", "end_date": "2025-12-31"},
+        {"start_date": "2025-09-01", "end_date": "2025-12-31"},
+        {"start_date": "2025-03-01"},  # to today
+        {"end_date": "2025-10-31"},  # the year before
+        {"start_date": "2025-12-31", "end_date": "2025-10-31"},  # reversed
+    ],
+)
+def test_chat_and_pairs_page_agree(recorded, no_ai_note, legs, window):
+    chat = execute_skill("run_pairs_backtest", {"ticker1": legs[0], "ticker2": legs[1], **window})
+    page = pairs.run_backtest(PairsRequest(stock1=legs[0], stock2=legs[1], **window))
+    assert chat["hedge_ratio"] == round(page["hedgeRatio"], 4)
+    assert chat["cointegration_p_value"] == round(page["cointegrationPValue"], 4)
+    assert chat["latest_z_score"] == round(page["latestZScore"], 3)
+    assert chat["trades"] == page["trades"]
+    assert chat["cumulative_return_pct"] == round(page["cumulativeReturn"] * 100, 2)
+    assert chat["position"] == POSITION_NAMES[page["pnlSeries"][-1]["position"]]
+
+
+@pytest.mark.parametrize(
+    "args, sent",
+    [
+        ({}, "the Pairs page default"),  # no dates and the default period: the page's last-year window
+        ({"period": "2y"}, {"period": "2y"}),
+        (
+            {"start_date": "2024-01-01", "end_date": "2024-12-31"},
+            {"start": pd.Timestamp("2024-01-01"), "end": pd.Timestamp("2024-12-31")},
+        ),
+        (  # an end date alone is used too, with the year before it
+            {"end_date": "2024-06-30", "period": "2y"},
+            {"start": pd.Timestamp("2023-07-01"), "end": pd.Timestamp("2024-06-30")},
+        ),
+    ],
+)
+def test_pairs_skill_downloads_the_requested_window(monkeypatch, args, sent):
+    calls = []
+    monkeypatch.setattr(yfinance, "download", lambda symbols, **k: calls.append(k) or price_frame())
+    execute_skill("run_pairs_backtest", {"ticker1": "spy", "ticker2": "iwm", **args})
+    (kwargs,) = calls
+    if sent == "the Pairs page default":
+        start, end = backtest_window(None, None)
+        sent = {"start": start, "end": end}
+    assert {k: v for k, v in kwargs.items() if k in ("period", "start", "end")} == sent
+
+
+def test_pairs_skill_rejects_a_bad_date(market):
+    result = execute_skill("run_pairs_backtest", {"ticker1": "spy", "ticker2": "iwm", "start_date": "soon"})
+    assert result == {"error": "Invalid date format. Use YYYY-MM-DD."}
+
+
+@pytest.mark.parametrize("coint_result", [ValueError("degenerate series"), (float("nan"), float("nan"))])
+def test_pairs_skill_still_backtests_without_a_cointegration_result(market, monkeypatch, coint_result):
+    from app.skills import analysis
+
+    def fake(a, b):
+        if isinstance(coint_result, Exception):
+            raise coint_result
+        return coint_result
+
+    args = {"ticker1": "spy", "ticker2": "iwm"}
+    tested = execute_skill("run_pairs_backtest", args)
+    monkeypatch.setattr(analysis, "cointegration", fake)
+    result = execute_skill("run_pairs_backtest", args)
+    assert (result["cointegration_p_value"], result["cointegrated"]) == (None, None)
+    assert result["cointegration_note"] == "Cointegration test unavailable"
+    # The backtest itself still ran, unchanged.
+    for key in ("hedge_ratio", "latest_z_score", "position", "trades", "cumulative_return_pct"):
+        assert result[key] == tested[key]
+
+
+def test_pairs_skill_rejects_the_same_ticker_twice(market):
+    result = execute_skill("run_pairs_backtest", {"ticker1": "spy", "ticker2": " SPY "})
+    assert result == {"error": "Pick two different ticker symbols"}

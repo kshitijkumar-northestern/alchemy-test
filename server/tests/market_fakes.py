@@ -1,7 +1,26 @@
 """Deterministic stand-ins for yfinance, so analysis tests never touch the network."""
 
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
+
+FIXTURES = Path(__file__).parent / "fixtures"
+
+
+def recorded_gold_bitcoin(start, end):
+    """Real GC=F and BTC-USD daily prices for 2025, recorded from Yahoo Finance on 2026-12-09.
+
+    Shaped and sliced like ``yf.download`` (end date exclusive). Gold has no weekend rows, as in
+    the live download. The assignment notebook's examples use these two assets.
+    """
+    df = pd.read_csv(FIXTURES / "gold_bitcoin_2025.csv", index_col="date", parse_dates=True)
+    df = df.loc[(df.index >= pd.Timestamp(start)) & (df.index < pd.Timestamp(end))]
+    fields = {"adj_close": "Adj Close", "close": "Close"}
+    df.columns = pd.MultiIndex.from_tuples(
+        [(fields[f], t) for f, t in (c.split(":") for c in df.columns)], names=["Price", "Ticker"]
+    )
+    return df
 
 
 def price_frame(symbols=("SPY", "IWM"), days=260, seed=7, multi_index=True):
