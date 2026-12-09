@@ -16,6 +16,14 @@ def test_ratios_and_statements_are_unchanged(monkeypatch, snapshot):
     assert [r["meets"] for r in result["ratios"]] == [True, True, True, True, True, True, False, True, True]
 
 
+def test_reads_revenue_from_yahoos_newer_label(monkeypatch):
+    # Newer statements say "Operating Revenue" and have no "Total Revenue" row.
+    monkeypatch.setattr(yfinance, "Ticker", FakeTicker)
+    expected = financials.get_financials("AAPL")["ratios"]
+    monkeypatch.setattr(yfinance, "Ticker", lambda s: FakeTicker(s, operating_revenue=True))
+    assert financials.get_financials("AAPL")["ratios"] == expected
+
+
 def test_empty_statements_serve_demo_data(monkeypatch):
     monkeypatch.setattr(yfinance, "Ticker", lambda s: FakeTicker(s, empty=True))
     result = financials.get_financials("ZZZZ")

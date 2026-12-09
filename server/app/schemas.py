@@ -28,7 +28,7 @@ class ChatResponse(BaseModel):
 
 
 class PairsRequest(BaseModel):
-    # In the professor's model stock1 is y and stock2 is X: the spread is y - (a + beta * X).
+    # stock1 is y and stock2 is X: the spread is y - (a + beta * X).
     stock1: str
     stock2: str
     start_date: str | None = None

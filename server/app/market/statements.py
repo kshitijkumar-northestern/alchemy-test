@@ -2,6 +2,10 @@
 
 import pandas as pd
 
+# Yahoo labels revenue "Total Revenue" in older statements and "Operating Revenue" in newer ones,
+# which have no "Total Revenue" row. Read them in this order.
+REVENUE_ITEMS = ("Total Revenue", "Operating Revenue")
+
 
 def first_statement(ticker, *names: str) -> pd.DataFrame:
     """The first non-empty statement among yfinance's aliases for it, else an empty frame.
@@ -21,10 +25,13 @@ def first_statement(ticker, *names: str) -> pd.DataFrame:
     return pd.DataFrame()
 
 
-def latest(statement: pd.DataFrame, item: str) -> float | None:
-    """The most recent value of a line item; None when it's missing or blank."""
-    try:
-        value = statement.loc[item, statement.columns[0]]
-        return None if pd.isna(value) else float(value)
-    except (KeyError, IndexError, TypeError, ValueError):
-        return None
+def latest(statement: pd.DataFrame, *items: str) -> float | None:
+    """The most recent value of the first line item that has one; None when all are missing or blank."""
+    for item in items:
+        try:
+            value = statement.loc[item, statement.columns[0]]
+            if not pd.isna(value):
+                return float(value)
+        except (KeyError, IndexError, TypeError, ValueError):
+            continue
+    return None

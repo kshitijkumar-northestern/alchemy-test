@@ -5,7 +5,7 @@ import logging
 import pandas as pd
 import yfinance as yf
 
-from ..market.statements import first_statement
+from ..market.statements import REVENUE_ITEMS, first_statement
 from ..utils.serialization import to_native
 
 logger = logging.getLogger(__name__)
@@ -24,6 +24,15 @@ def _cell(df: pd.DataFrame, key: str, col: int = 0):
     except KeyError:
         pass
     return None
+
+
+def _first_cell(df: pd.DataFrame, *keys: str):
+    """The first of several line items with a non-zero value, else whatever the first one holds."""
+    for key in keys:
+        value = _cell(df, key)
+        if value:
+            return value
+    return _cell(df, keys[0])
 
 
 def _ratio(num, den):
@@ -129,7 +138,7 @@ def get_financials(symbol: str) -> dict:
             return demo_financials(symbol)
 
         gp = _cell(inc, "Gross Profit")
-        rev = _cell(inc, "Total Revenue")
+        rev = _first_cell(inc, *REVENUE_ITEMS)
         sga = _cell(inc, "Selling General And Administration")
         rd = _cell(inc, "Research And Development")
         dep = _cell(inc, "Reconciled Depreciation")

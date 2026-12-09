@@ -50,6 +50,17 @@ describe('buildPeriodSeries', () => {
     expect(buildPeriodSeries([row('Net Income', [1, 2, 3])])).toEqual(EMPTY)
   })
 
+  it("reads revenue from Yahoo's newer label, never from cost of revenue", () => {
+    const out = buildPeriodSeries([
+      row('Reconciled Cost Of Revenue', [50, 40, 30]),
+      row('Cost Of Revenue', [50, 40, 30]),
+      row('Operating Revenue', [200, 100, 80]),
+      row('Gross Profit', [150, 60, 50]),
+    ])
+    expect(out.revenue.map((r) => r.revenue)).toEqual([80, 100, 200])
+    expect(out.latest.grossMargin).toBe(75)
+  })
+
   it('orders periods oldest first and computes margins as a percent of revenue', () => {
     const out = buildPeriodSeries([
       row('Total Revenue', [200, 100, 400]),

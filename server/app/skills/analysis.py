@@ -6,12 +6,12 @@ import yfinance as yf
 from ..market import pairs_model, snapshot
 from ..market.pairs_model import ENTRY_SIGMA, backtest
 from ..market.prices import aligned, backtest_window, closing_prices
-from ..market.statements import first_statement, latest
+from ..market.statements import REVENUE_ITEMS, first_statement, latest
 from ..market.stats import cointegration
 from ..utils.serialization import to_float
 
 MIN_OVERLAP_DAYS = 30
-PAIRS_MODEL = f"The Pairs page's model, the professor's from the assignment: {pairs_model.DESCRIPTION}"
+PAIRS_MODEL = f"The Pairs page's model: {pairs_model.DESCRIPTION}"
 
 REWARD_TO_RISK = 2.0  # assumed by the Kelly sizing
 MAX_POSITION = 0.30  # of the portfolio, whatever the Kelly fraction says
@@ -36,7 +36,7 @@ def analyze_financials(symbol: str) -> dict:
         if income.empty:
             return {"error": f"No financial data found for {symbol}"}
 
-        revenue = latest(income, "Total Revenue")
+        revenue = latest(income, *REVENUE_ITEMS)
         gross_profit = latest(income, "Gross Profit")
         liabilities = latest(balance, "Total Liabilities Net Minority Interest")
         equity = latest(balance, "Total Equity Gross Minority Interest")

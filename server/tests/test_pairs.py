@@ -1,4 +1,4 @@
-"""Pairs-trading backtest: the professor's model, exact results pinned by snapshot, plus every error path."""
+"""Pairs-trading backtest: reference results, exact results pinned by snapshot, plus every error path."""
 
 import numpy as np
 import pandas as pd
@@ -16,7 +16,7 @@ from .market_fakes import price_frame
 
 REQ = {"stock1": "spy", "stock2": "iwm", "start_date": "2025-01-01", "end_date": "2025-12-31"}
 
-# The professor's reference: GC=F is X (stock B), BTC-USD is y (stock A), over 2025.
+# The reference run: GC=F is X (stock B), BTC-USD is y (stock A), over 2025.
 REFERENCE = {"stock1": "BTC-USD", "stock2": "GC=F", "start_date": "2025-01-01", "end_date": "2025-12-31"}
 
 
@@ -45,12 +45,12 @@ def by_date(rows, date):
     return row
 
 
-# The notebook's printed results, on the same Yahoo Finance prices.
+# The reference run's printed results, on the same Yahoo Finance prices.
 
 
-def test_reproduces_the_professors_reference_backtest(recorded):
+def test_reproduces_the_reference_backtest(recorded):
     result = pairs.run_backtest(PairsRequest(**REFERENCE))
-    # The notebook prints "Hedge ratio (beta): 3.525853845458681"
+    # The reference run prints "Hedge ratio (beta): 3.525853845458681"
     # and "Final Strategy Return: -0.0684489330615019".
     assert result["hedgeRatio"] == pytest.approx(3.525853845458681, rel=1e-9)
     assert result["cumulativeReturn"] == pytest.approx(-0.0684489330615019, rel=1e-9)
@@ -60,7 +60,7 @@ def test_reproduces_the_professors_reference_backtest(recorded):
 @pytest.mark.parametrize(
     "date, spread, position, portfolio_value",
     [
-        # Rows of the notebook's last-30-days table, to its 6 printed decimals.
+        # Rows of the reference run's last-30-days table, to its 6 printed decimals.
         ("2025-11-17", -11940.662270, 0, 1.241183),
         # Long from this close, but today's return still belongs to yesterday's flat book.
         ("2025-11-20", -17351.513952, 1, 1.241183),
@@ -69,7 +69,7 @@ def test_reproduces_the_professors_reference_backtest(recorded):
         ("2025-12-15", -18533.946806, 1, 0.969323),
     ],
 )
-def test_matches_the_notebooks_daily_table(recorded, date, spread, position, portfolio_value):
+def test_matches_the_reference_daily_table(recorded, date, spread, position, portfolio_value):
     result = pairs.run_backtest(PairsRequest(**REFERENCE))
     assert by_date(result["spreadSeries"], date)["spread"] == pytest.approx(spread, abs=5e-7)
     day = by_date(result["pnlSeries"], date)
@@ -77,8 +77,8 @@ def test_matches_the_notebooks_daily_table(recorded, date, spread, position, por
     assert day["cumulativeReturn"] == pytest.approx(portfolio_value - 1, abs=5e-7)
 
 
-def test_cointegration_matches_the_notebook(recorded):
-    # Notebook's "Gold vs Bitcoin" test: coint(gold, bitcoin) on raw closes, 2025-09-01 to 2025-12-31.
+def test_cointegration_matches_the_reference(recorded):
+    # The reference "Gold vs Bitcoin" test: coint(gold, bitcoin) on raw closes, 2025-09-01 to 2025-12-31.
     req = PairsRequest(stock1="GC=F", stock2="BTC-USD", start_date="2025-09-01", end_date="2025-12-31")
     result = pairs.run_backtest(req)
     assert result["cointegrationTestStatistic"] == pytest.approx(-2.6239952689666306, rel=1e-9)
@@ -108,7 +108,7 @@ def test_a_flat_hedge_leg_still_gets_a_constant():
     assert spread.mean() == pytest.approx(0, abs=1e-12)
 
 
-def test_positions_follow_the_professors_rules():
+def test_positions_follow_the_trading_rules():
     # Mean 0 and std 1, so the spread reads in sigmas. (spread, position at that close):
     steps = [
         (0.0, 0),  # starts flat

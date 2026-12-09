@@ -41,6 +41,13 @@ def test_analyze_financials(market, snapshot):
     snapshot("skill_analyze_financials", execute_skill("analyze_financials", {"symbol": "aapl"}))
 
 
+def test_analyze_financials_reads_yahoos_newer_revenue_label(market, monkeypatch):
+    # Newer statements say "Operating Revenue" and have no "Total Revenue" row.
+    expected = execute_skill("analyze_financials", {"symbol": "aapl"})
+    monkeypatch.setattr(yfinance, "Ticker", lambda s: FakeTicker(s, operating_revenue=True))
+    assert execute_skill("analyze_financials", {"symbol": "aapl"}) == expected
+
+
 def test_pairs_backtest(market, snapshot):
     result = execute_skill("run_pairs_backtest", {"ticker1": "spy", "ticker2": "iwm"})
     snapshot("skill_pairs_backtest", result)
@@ -182,7 +189,7 @@ def no_ai_note(monkeypatch):
     monkeypatch.setattr(pairs, "_insight", lambda *a, **k: None)
 
 
-def test_pairs_skill_reproduces_the_professors_reference(recorded):
+def test_pairs_skill_reproduces_the_reference_backtest(recorded):
     result = execute_skill(
         "run_pairs_backtest",
         {"ticker1": "BTC-USD", "ticker2": "GC=F", "start_date": "2025-01-01", "end_date": "2025-12-31"},

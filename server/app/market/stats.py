@@ -14,7 +14,7 @@ def hedge(y: pd.Series, x: pd.Series) -> tuple[float, pd.Series]:
 
 
 def cointegration(a: pd.Series, b: pd.Series) -> tuple[float, float]:
-    """Engle-Granger test of A on B over raw prices, as in the assignment notebook.
+    """Engle-Granger test of A on B over raw prices.
 
     Runs on the dates both series have a price for. Returns (test statistic, p-value).
     """

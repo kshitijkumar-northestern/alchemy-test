@@ -1,4 +1,4 @@
-/** Initial values for the backtest form. Stock A is y and stock B is X in the professor's model. */
+/** Initial values for the backtest form. Stock A is y and stock B is X. */
 export const PAIRS_DEFAULTS = {
   stock1: 'SPY',
   stock2: 'IWM',

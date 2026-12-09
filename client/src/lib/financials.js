@@ -23,7 +23,9 @@ const num = (v) => (typeof v === 'number' ? v : null)
  */
 export function buildPeriodSeries(incomeStatement) {
   if (!incomeStatement?.length) return { revenue: [], margins: [], growth: null, latest: {} }
-  const rev = findRow(incomeStatement, 'total\\s*revenue', 'revenue')
+  // Yahoo labels revenue "Total Revenue" in older statements and "Operating Revenue" in newer ones.
+  // Match whole names: a loose /revenue/ would pick "Cost Of Revenue", which comes first.
+  const rev = findRow(incomeStatement, '^total\\s*revenue$', '^operating\\s*revenue$', '^revenue$')
   const ni = findRow(incomeStatement, 'net\\s*income')
   const gp = findRow(incomeStatement, 'gross\\s*profit')
   const op = findRow(incomeStatement, 'operating\\s*income')

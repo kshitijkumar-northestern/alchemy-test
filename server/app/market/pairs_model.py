@@ -1,4 +1,4 @@
-"""The professor's pairs-trading model from the assignment notebook, shared by the Pairs page and chat.
+"""The pairs-trading model, shared by the Pairs page and chat.
 
 y is the first leg and X the second, the hedge. One OLS of y on a constant and X over the whole
 window gives the hedge ratio, and its residual is the spread. Trades open beyond the spread's

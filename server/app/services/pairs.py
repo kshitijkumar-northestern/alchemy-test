@@ -1,4 +1,4 @@
-"""Pairs-trading backtest endpoint: market data in, the professor's model (market/pairs_model.py) out."""
+"""Pairs-trading backtest endpoint: market data in, the pairs model (market/pairs_model.py) out."""
 
 import logging
 

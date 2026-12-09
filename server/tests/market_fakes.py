@@ -12,7 +12,7 @@ def recorded_gold_bitcoin(start, end):
     """Real GC=F and BTC-USD daily prices for 2025, recorded from Yahoo Finance on 2026-12-09.
 
     Shaped and sliced like ``yf.download`` (end date exclusive). Gold has no weekend rows, as in
-    the live download. The assignment notebook's examples use these two assets.
+    the live download. The reference results in test_pairs.py use these two assets.
     """
     df = pd.read_csv(FIXTURES / "gold_bitcoin_2025.csv", index_col="date", parse_dates=True)
     df = df.loc[(df.index >= pd.Timestamp(start)) & (df.index < pd.Timestamp(end))]
@@ -83,12 +83,25 @@ def statements():
     return income, balance, cashflow
 
 
+def operating_revenue_layout(income):
+    """Yahoo's newer income statement: no "Total Revenue" row. Revenue is "Operating Revenue", listed
+    after two cost-of-revenue rows, so a loose search for "revenue" finds a cost first."""
+    income = income.rename(index={"Total Revenue": "Operating Revenue"})
+    cost = income.loc["Operating Revenue"] - income.loc["Gross Profit"]
+    costs = pd.DataFrame([cost, cost], index=["Reconciled Cost Of Revenue", "Cost Of Revenue"])
+    return pd.concat([costs, income])
+
+
 class FakeTicker:
     """Enough of ``yf.Ticker`` for the financials and reflexivity code paths."""
 
-    def __init__(self, symbol, *, empty=False, info=None, history_days=252, drift=0.002):
+    def __init__(
+        self, symbol, *, empty=False, info=None, history_days=252, drift=0.002, operating_revenue=False
+    ):
         self.symbol = symbol
         income, balance, cashflow = statements()
+        if operating_revenue:
+            income = operating_revenue_layout(income)
         blank = pd.DataFrame()
         self.financials = blank if empty else income
         self.income_stmt = blank if empty else income

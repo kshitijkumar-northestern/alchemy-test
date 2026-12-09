@@ -145,14 +145,14 @@ Users can upload CSV/XLSX files (max 10MB) through the chat UI. These files are 
 
 ## Pairs Trading Model
 
-The Pairs page and the chat's `run_pairs_backtest` tool run the professor's model from the assignment notebook, step for step (`server/app/market/pairs_model.py`), so they report the same numbers for the same window. Stock A (`ticker1` in chat) is y and stock B (`ticker2`) is X.
+The Pairs page and the chat's `run_pairs_backtest` tool run the same pairs-trading model, step for step (`server/app/market/pairs_model.py`), so they report the same numbers for the same window. Stock A (`ticker1` in chat) is y and stock B (`ticker2`) is X.
 
 1. **Cointegration (optional).** Engle–Granger test, `statsmodels` `coint(y, X)` on raw closing prices; p < 0.05 reads as cointegrated. The checkbox on the form skips it.
 2. **Spread.** One OLS of `y ~ const + X` over the whole window. The hedge ratio is its slope and the spread is its residual.
 3. **Positions.** Short the spread (short y, long X) above mean + 1.2σ, long it below mean − 1.2σ, flat once it is within 0.1σ of the mean, otherwise hold. A position can flip straight from short to long.
 4. **P&L.** `strategy_return = position.shift(1) * (ret_y − beta * ret_X)`: each day's return goes to the position held at the previous close. Cumulative P&L is `(1 + strategy_return).cumprod()`.
 
-The reference result, GC=F (X) against BTC-USD (y) from 2025-01-01 to 2025-12-31, is a hedge ratio of 3.525853845458681 and a final return of −6.84%. `tests/test_pairs.py` pins it, along with rows of the notebook's daily table and its Gold vs Bitcoin cointegration test, on recorded Yahoo Finance prices (`tests/fixtures/gold_bitcoin_2025.csv`); `tests/test_skills.py` checks that the chat tool and the Pairs page agree on them.
+The reference result, GC=F (X) against BTC-USD (y) from 2025-01-01 to 2025-12-31, is a hedge ratio of 3.525853845458681 and a final return of −6.84%. `tests/test_pairs.py` pins it, along with rows of the reference run's daily table and its Gold vs Bitcoin cointegration test, on recorded Yahoo Finance prices (`tests/fixtures/gold_bitcoin_2025.csv`); `tests/test_skills.py` checks that the chat tool and the Pairs page agree on them.
 
 Two properties of the model are worth knowing when reading results. The hedge ratio is fitted on price levels but applied to returns, so a large ratio levers the X leg: pairs with very different prices (BTC-USD against a stock, gold against silver) can show very large gains or losses, and a single day can lose more than the whole portfolio. The mean, σ, and hedge ratio are fitted on the whole window, so the backtest is in-sample.
 
